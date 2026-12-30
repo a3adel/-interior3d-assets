@@ -221,6 +221,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-4f4f9143-f351-41ce-8662-f8a55679da05/1/pack.interior3dpack",
    "thumb": "items/a-4f4f9143-f351-41ce-8662-f8a55679da05/1/thumb.jpg"
+  },
+  {
+   "id": "a-28660ec2-65e5-4e55-9750-a9da62bf7e46",
+   "name": "Double Vanity with Mirrors",
+   "type": "Bathroom",
+   "description": "Wall-hung oak vanity, 140 cm, with two bowl basins, brass taps and two round mirrors. Counter height 86 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2057336,
+   "sha256": "866f445a3df7b0d33ab7f6347f06d0769d7016f9b8c125f633c0429f3ec140c9",
+   "updated": "2026-12-30",
+   "pack": "items/a-28660ec2-65e5-4e55-9750-a9da62bf7e46/1/pack.interior3dpack",
+   "thumb": "items/a-28660ec2-65e5-4e55-9750-a9da62bf7e46/1/thumb.jpg"
   }
  ]
 }
