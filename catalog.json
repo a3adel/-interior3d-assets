@@ -1586,6 +1586,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-4fae72ff-5f54-47ea-88a6-9d23a513bbaf/1/pack.interior3dpack",
    "thumb": "items/a-4fae72ff-5f54-47ea-88a6-9d23a513bbaf/1/thumb.jpg"
+  },
+  {
+   "id": "a-eb8ee828-81d9-4c7e-99d7-57f09ec8eab9",
+   "name": "Trundle Bed",
+   "type": "Beds",
+   "description": "White day bed, 204 × 96 cm, with a second bed on castors under it, shown rolled out. Sleeps two children.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4900072,
+   "sha256": "c2fd5d63bc3d6dd3f5f8b7f7efbafd7d5c1d76b5b5feda37584f10f379ae1da4",
+   "updated": "2026-12-30",
+   "pack": "items/a-eb8ee828-81d9-4c7e-99d7-57f09ec8eab9/1/pack.interior3dpack",
+   "thumb": "items/a-eb8ee828-81d9-4c7e-99d7-57f09ec8eab9/1/thumb.jpg"
   }
  ]
 }
