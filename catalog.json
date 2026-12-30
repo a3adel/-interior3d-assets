@@ -988,6 +988,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-01eeab52-c003-42ae-a7c6-2dad7a63368e/1/pack.interior3dpack",
    "thumb": "items/a-01eeab52-c003-42ae-a7c6-2dad7a63368e/1/thumb.jpg"
+  },
+  {
+   "id": "a-3089ef8d-17b9-4884-995f-2fc9413b40e3",
+   "name": "Magnetic Track with Spotlights",
+   "type": "Lighting",
+   "description": "Black ceiling track, 200 cm, with five spotlights aimed towards the wall behind. Set for a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 233412,
+   "sha256": "4a55a6ecc9d80a31fcb42275cd120985d25bedb460ca105d8d2f7940fe86ffac",
+   "updated": "2026-12-30",
+   "pack": "items/a-3089ef8d-17b9-4884-995f-2fc9413b40e3/1/pack.interior3dpack",
+   "thumb": "items/a-3089ef8d-17b9-4884-995f-2fc9413b40e3/1/thumb.jpg"
   }
  ]
 }
