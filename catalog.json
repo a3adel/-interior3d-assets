@@ -2223,6 +2223,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-bc13dfb6-44f2-4a07-980d-1dc65dfc2da1/1/pack.interior3dpack",
    "thumb": "items/a-bc13dfb6-44f2-4a07-980d-1dc65dfc2da1/1/thumb.jpg"
+  },
+  {
+   "id": "a-b4b89377-5a30-44b0-87d2-b1bfd218ac37",
+   "name": "Office Phone Booth",
+   "type": "Other",
+   "description": "One-person booth, 100 × 100 cm and 220 cm high, with a glass door, felt walls, a shelf, a stool and its own light.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4777318,
+   "sha256": "7a4c464367a83d3b11632bd32191f204764c42f10e9cc2efb544678193df1047",
+   "updated": "2026-12-30",
+   "pack": "items/a-b4b89377-5a30-44b0-87d2-b1bfd218ac37/1/pack.interior3dpack",
+   "thumb": "items/a-b4b89377-5a30-44b0-87d2-b1bfd218ac37/1/thumb.jpg"
   }
  ]
 }
