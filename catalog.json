@@ -637,6 +637,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-128dc17c-b2c9-4a65-9895-f60ef9b15e28/1/pack.interior3dpack",
    "thumb": "items/a-128dc17c-b2c9-4a65-9895-f60ef9b15e28/1/thumb.jpg"
+  },
+  {
+   "id": "a-dd391bb0-9ad4-428a-b002-2a0abcf0b936",
+   "name": "Pot Rack with Pans",
+   "type": "Kitchen",
+   "description": "Black steel ceiling rack, 110 cm wide, with six copper, steel and iron pans on brass hooks. Set for a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 445307,
+   "sha256": "95d4b640d79d342785e4ad6dc5cbaff749a1655c1802265bce21e3d68549ae83",
+   "updated": "2026-12-30",
+   "pack": "items/a-dd391bb0-9ad4-428a-b002-2a0abcf0b936/1/pack.interior3dpack",
+   "thumb": "items/a-dd391bb0-9ad4-428a-b002-2a0abcf0b936/1/thumb.jpg"
   }
  ]
 }
