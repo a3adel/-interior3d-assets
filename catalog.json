@@ -169,6 +169,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-67013916-0b05-477f-8d80-d76d1ff81c3e/1/pack.interior3dpack",
    "thumb": "items/a-67013916-0b05-477f-8d80-d76d1ff81c3e/1/thumb.jpg"
+  },
+  {
+   "id": "a-9b122a9e-3615-4d57-aaa1-6f5c9c19705b",
+   "name": "Three-Ring LED Chandelier",
+   "type": "Lighting",
+   "description": "Three tilted brass LED rings, the largest 80 cm, for a reception, dining table or stairwell. Set for a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 309713,
+   "sha256": "f87a90271095695d981da302fee0da8da000af9c71aaff470e1cf54f742fcf12",
+   "updated": "2026-12-30",
+   "pack": "items/a-9b122a9e-3615-4d57-aaa1-6f5c9c19705b/1/pack.interior3dpack",
+   "thumb": "items/a-9b122a9e-3615-4d57-aaa1-6f5c9c19705b/1/thumb.jpg"
   }
  ]
 }
