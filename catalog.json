@@ -1872,6 +1872,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-33882458-3bf5-4c26-8204-81c1f64f71bf/1/pack.interior3dpack",
    "thumb": "items/a-33882458-3bf5-4c26-8204-81c1f64f71bf/1/thumb.jpg"
+  },
+  {
+   "id": "a-aaad3b8b-63c5-470d-9d84-012a215bd2c8",
+   "name": "Shop Cash Desk",
+   "type": "Tables",
+   "description": "Oak-fronted counter, 140 × 60 cm and 95 cm high, with a till, card reader, receipt printer, paper bags and three drawers on the cashier’s side.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2159633,
+   "sha256": "262f011c0f61ef896f72e67f3a70ef019c6604d5c8a7c3438e4e85970924349b",
+   "updated": "2026-12-30",
+   "pack": "items/a-aaad3b8b-63c5-470d-9d84-012a215bd2c8/1/pack.interior3dpack",
+   "thumb": "items/a-aaad3b8b-63c5-470d-9d84-012a215bd2c8/1/thumb.jpg"
   }
  ]
 }
