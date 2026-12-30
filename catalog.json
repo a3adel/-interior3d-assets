@@ -2119,6 +2119,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f91b845c-0d2e-4bd7-855c-c103ddb81d60/1/pack.interior3dpack",
    "thumb": "items/a-f91b845c-0d2e-4bd7-855c-c103ddb81d60/1/thumb.jpg"
+  },
+  {
+   "id": "a-3096f211-82ce-43aa-a66e-d92f45bc20d0",
+   "name": "Workstation for Four",
+   "type": "Tables",
+   "description": "Shared oak desk, 280 × 160 cm, with felt screens between the places, four monitors and keyboards, drawer units and a cable tray. Add chairs.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3509356,
+   "sha256": "74110e38078027347daeb51efec1c2ef28dd524a0453dfed32cad777ef601c4a",
+   "updated": "2026-12-30",
+   "pack": "items/a-3096f211-82ce-43aa-a66e-d92f45bc20d0/1/pack.interior3dpack",
+   "thumb": "items/a-3096f211-82ce-43aa-a66e-d92f45bc20d0/1/thumb.jpg"
   }
  ]
 }
