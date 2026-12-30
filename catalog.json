@@ -702,6 +702,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-56fd34be-2c43-4c56-9801-89fe2138916d/1/pack.interior3dpack",
    "thumb": "items/a-56fd34be-2c43-4c56-9801-89fe2138916d/1/thumb.jpg"
+  },
+  {
+   "id": "a-ee221cc4-b899-416d-87f0-24c11d296402",
+   "name": "Backlit Bathroom Mirror",
+   "type": "Bathroom",
+   "description": "Rounded mirror, 80 × 100 cm, with a glowing edge and working light. Placed with its centre 1.5 m above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 55568,
+   "sha256": "d10b022c627788359c696b377e84b6dbf3f7e29cb1a7d4f34819e4505a8052b6",
+   "updated": "2026-12-30",
+   "pack": "items/a-ee221cc4-b899-416d-87f0-24c11d296402/1/pack.interior3dpack",
+   "thumb": "items/a-ee221cc4-b899-416d-87f0-24c11d296402/1/thumb.jpg"
   }
  ]
 }
