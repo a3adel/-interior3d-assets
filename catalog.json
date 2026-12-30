@@ -1261,6 +1261,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ee229d2a-db11-4ee1-9f4f-3b0e9aec860b/1/pack.interior3dpack",
    "thumb": "items/a-ee229d2a-db11-4ee1-9f4f-3b0e9aec860b/1/thumb.jpg"
+  },
+  {
+   "id": "a-b40c367b-29df-418e-915c-5d20dc0ecdac",
+   "name": "Dining Set for Six",
+   "type": "Room set",
+   "description": "Walnut table, 200 × 95 cm, six boucle chairs, a jute rug and a rattan pendant with a warm light. Set for a 2.8 m ceiling. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 9237027,
+   "sha256": "0da157469b13068cf2f3f765ee8fa596b5631408d449e8e8ce690f6882eb91cf",
+   "updated": "2026-12-30",
+   "pack": "items/a-b40c367b-29df-418e-915c-5d20dc0ecdac/1/pack.interior3dpack",
+   "thumb": "items/a-b40c367b-29df-418e-915c-5d20dc0ecdac/1/thumb.jpg"
   }
  ]
 }
