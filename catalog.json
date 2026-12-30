@@ -247,6 +247,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-dec27736-1325-42e4-9366-5f5b564947b9/1/pack.interior3dpack",
    "thumb": "items/a-dec27736-1325-42e4-9366-5f5b564947b9/1/thumb.jpg"
+  },
+  {
+   "id": "a-c38caff4-22eb-428a-ae7c-f3f81ca705b0",
+   "name": "Hanging Egg Chair",
+   "type": "Outdoor",
+   "description": "Woven egg chair with ivory cushions on a curved steel stand, for a balcony, terrace or reading corner.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4353109,
+   "sha256": "f8babb998bab19c53eaf86e674d035f444d07e62ffb576bfe26b6f9f62fb0094",
+   "updated": "2026-12-30",
+   "pack": "items/a-c38caff4-22eb-428a-ae7c-f3f81ca705b0/1/pack.interior3dpack",
+   "thumb": "items/a-c38caff4-22eb-428a-ae7c-f3f81ca705b0/1/thumb.jpg"
   }
  ]
 }
