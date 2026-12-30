@@ -806,6 +806,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7b13e3b6-b5c5-4ed4-a136-f3f97c8e3091/1/pack.interior3dpack",
    "thumb": "items/a-7b13e3b6-b5c5-4ed4-a136-f3f97c8e3091/1/thumb.jpg"
+  },
+  {
+   "id": "a-117c7c73-6aa9-4877-9aae-5fe0faed8ef0",
+   "name": "Meeting Table for 8",
+   "type": "Tables",
+   "description": "Boat-shaped walnut table, 280 × 120 cm, with panel legs and a cable box in the middle. Seats eight.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1346048,
+   "sha256": "8dccadec99e18137e638b362436bd6538e776b4df0419217a337583bec59ddf3",
+   "updated": "2026-12-30",
+   "pack": "items/a-117c7c73-6aa9-4877-9aae-5fe0faed8ef0/1/pack.interior3dpack",
+   "thumb": "items/a-117c7c73-6aa9-4877-9aae-5fe0faed8ef0/1/thumb.jpg"
   }
  ]
 }
