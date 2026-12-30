@@ -611,6 +611,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-368f9e8d-cad7-43ee-aa89-59befe40c1de/1/pack.interior3dpack",
    "thumb": "items/a-368f9e8d-cad7-43ee-aa89-59befe40c1de/1/thumb.jpg"
+  },
+  {
+   "id": "a-175c907b-a43f-4023-83ad-361080fb61ca",
+   "name": "Open Kitchen Shelves with Dishes",
+   "type": "Kitchen",
+   "description": "Two oak wall shelves, 120 × 25 cm, on black brackets, with plates, bowls, jars, mugs and glasses. The lower shelf is 1.4 m above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3566856,
+   "sha256": "d2e103e99a675779ab4e3477b35f4c6e7c47f5f67af1099ad218d280003f2540",
+   "updated": "2026-12-30",
+   "pack": "items/a-175c907b-a43f-4023-83ad-361080fb61ca/1/pack.interior3dpack",
+   "thumb": "items/a-175c907b-a43f-4023-83ad-361080fb61ca/1/thumb.jpg"
   }
  ]
 }
