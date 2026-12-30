@@ -351,6 +351,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-b26f5d41-a594-443e-8493-afff268a7b8e/1/pack.interior3dpack",
    "thumb": "items/a-b26f5d41-a594-443e-8493-afff268a7b8e/1/thumb.jpg"
+  },
+  {
+   "id": "a-ec6858d8-5e10-416e-9b89-12394d24dfa7",
+   "name": "Arched Console Table",
+   "type": "Tables",
+   "description": "Walnut console, 140 × 36 cm and 80 cm high, on two open arches. For an entrance or behind a sofa.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1331637,
+   "sha256": "d8d3f069f665f8bfcd02da2a9588e7ff8a18ba1abc1db905e4afc561f17644ce",
+   "updated": "2026-12-30",
+   "pack": "items/a-ec6858d8-5e10-416e-9b89-12394d24dfa7/1/pack.interior3dpack",
+   "thumb": "items/a-ec6858d8-5e10-416e-9b89-12394d24dfa7/1/thumb.jpg"
   }
  ]
 }
