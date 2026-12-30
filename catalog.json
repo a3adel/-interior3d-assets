@@ -1157,6 +1157,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-e97ee053-ce95-4685-acaa-341281952660/1/pack.interior3dpack",
    "thumb": "items/a-e97ee053-ce95-4685-acaa-341281952660/1/thumb.jpg"
+  },
+  {
+   "id": "a-e6636199-18a8-47db-9e4b-07d4c5004ae2",
+   "name": "Fiddle-Leaf Fig in Basket",
+   "type": "Decor",
+   "description": "Indoor fig tree with large glossy leaves in a woven basket, about 180 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1442010,
+   "sha256": "12426c5dd2b5437d96f3233df3ffcbdb46741cf5cb6e5d452c66b6137536b117",
+   "updated": "2026-12-30",
+   "pack": "items/a-e6636199-18a8-47db-9e4b-07d4c5004ae2/1/pack.interior3dpack",
+   "thumb": "items/a-e6636199-18a8-47db-9e4b-07d4c5004ae2/1/thumb.jpg"
   }
  ]
 }
