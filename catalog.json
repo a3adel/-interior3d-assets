@@ -1417,6 +1417,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-2c5293e1-7355-4aed-9ba6-04be70feaaad/1/pack.interior3dpack",
    "thumb": "items/a-2c5293e1-7355-4aed-9ba6-04be70feaaad/1/thumb.jpg"
+  },
+  {
+   "id": "a-6369384d-de7a-45de-a300-87e0c7fd7560",
+   "name": "Corner Display Cabinet",
+   "type": "Storage",
+   "description": "Lit walnut cabinet for a room corner, 72 cm along each wall and 200 cm high, with an arched glass door. Set for a corner at the back left.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1970362,
+   "sha256": "9aefb3de6fe95ec16f001a79448e846e7d060e8dc0efb73874caedbc3d886829",
+   "updated": "2026-12-30",
+   "pack": "items/a-6369384d-de7a-45de-a300-87e0c7fd7560/1/pack.interior3dpack",
+   "thumb": "items/a-6369384d-de7a-45de-a300-87e0c7fd7560/1/thumb.jpg"
   }
  ]
 }
