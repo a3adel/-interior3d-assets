@@ -754,6 +754,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-94c8ba2b-bd80-4cd7-9f0b-93a5109f204b/1/pack.interior3dpack",
    "thumb": "items/a-94c8ba2b-bd80-4cd7-9f0b-93a5109f204b/1/thumb.jpg"
+  },
+  {
+   "id": "a-d7749ecc-a1ac-4afe-a659-8fd6cf37d49f",
+   "name": "Laundry Baskets",
+   "type": "Storage",
+   "description": "Three woven seagrass baskets, 24, 40 and 58 cm high, with a linen liner and folded towels.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 6429893,
+   "sha256": "21c74fedcdf2703bc29da87b267d14b339c0c1ec3c3379f03f2e14fc8327eb55",
+   "updated": "2026-12-30",
+   "pack": "items/a-d7749ecc-a1ac-4afe-a659-8fd6cf37d49f/1/pack.interior3dpack",
+   "thumb": "items/a-d7749ecc-a1ac-4afe-a659-8fd6cf37d49f/1/thumb.jpg"
   }
  ]
 }
