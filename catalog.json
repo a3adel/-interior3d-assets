@@ -260,6 +260,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-c38caff4-22eb-428a-ae7c-f3f81ca705b0/1/pack.interior3dpack",
    "thumb": "items/a-c38caff4-22eb-428a-ae7c-f3f81ca705b0/1/thumb.jpg"
+  },
+  {
+   "id": "a-2d747069-7937-43e4-9329-0274f1478e1b",
+   "name": "Modular Sofa, Three Modules",
+   "type": "Seating",
+   "description": "Low modular sofa in caramel corduroy, 300 × 100 cm: a corner, a middle and a pouf module in one row.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4087633,
+   "sha256": "912716a41721548ff4676d22b74c4f53503f957701720d2fa66129b6f8945418",
+   "updated": "2026-12-30",
+   "pack": "items/a-2d747069-7937-43e4-9329-0274f1478e1b/1/pack.interior3dpack",
+   "thumb": "items/a-2d747069-7937-43e4-9329-0274f1478e1b/1/thumb.jpg"
   }
  ]
 }
