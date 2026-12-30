@@ -1521,6 +1521,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-848b927b-e835-4e64-a314-d6e3bfc3ac44/1/pack.interior3dpack",
    "thumb": "items/a-848b927b-e835-4e64-a314-d6e3bfc3ac44/1/thumb.jpg"
+  },
+  {
+   "id": "a-28779c68-c900-4f18-adc6-feb82b89c2c1",
+   "name": "Incense Burner Set",
+   "type": "Decor",
+   "description": "Brass mabkhara with a box of oud, perfume and tongs on a tray, 44 cm wide. Placed at table height, 38 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2135064,
+   "sha256": "12bfbcb8bda0b7b5b616a26a3a228fc3a212ee9105a1bd1bef98e070e8c8260f",
+   "updated": "2026-12-30",
+   "pack": "items/a-28779c68-c900-4f18-adc6-feb82b89c2c1/1/pack.interior3dpack",
+   "thumb": "items/a-28779c68-c900-4f18-adc6-feb82b89c2c1/1/thumb.jpg"
   }
  ]
 }
