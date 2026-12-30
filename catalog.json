@@ -1235,6 +1235,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f7f8c6bf-96fd-4d56-8b60-6493e2c3f314/1/pack.interior3dpack",
    "thumb": "items/a-f7f8c6bf-96fd-4d56-8b60-6493e2c3f314/1/thumb.jpg"
+  },
+  {
+   "id": "a-659c6062-e642-40f0-878a-5da32f255894",
+   "name": "Treadmill",
+   "type": "Other",
+   "description": "Treadmill for a home gym, 76 × 172 cm, with handrails and a lit console.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 182290,
+   "sha256": "5c1accfbd2349b9fc99108756752c79bd34c4a2a0799b2d02b35e18c76886af1",
+   "updated": "2026-12-30",
+   "pack": "items/a-659c6062-e642-40f0-878a-5da32f255894/1/pack.interior3dpack",
+   "thumb": "items/a-659c6062-e642-40f0-878a-5da32f255894/1/thumb.jpg"
   }
  ]
 }
