@@ -325,6 +325,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-e5449e35-20a1-4b7f-9755-4faf00d22842/1/pack.interior3dpack",
    "thumb": "items/a-e5449e35-20a1-4b7f-9755-4faf00d22842/1/thumb.jpg"
+  },
+  {
+   "id": "a-5317c2ac-92ec-4019-9d52-d3ba172b1915",
+   "name": "Fluted Drum Coffee Table",
+   "type": "Tables",
+   "description": "Round fluted oak coffee table, 90 cm across and 38 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1718553,
+   "sha256": "3ce2764f8841860c77cf77b4281facff77141f6d3f5f1286cfccd4d9d9db777d",
+   "updated": "2026-12-30",
+   "pack": "items/a-5317c2ac-92ec-4019-9d52-d3ba172b1915/1/pack.interior3dpack",
+   "thumb": "items/a-5317c2ac-92ec-4019-9d52-d3ba172b1915/1/thumb.jpg"
   }
  ]
 }
