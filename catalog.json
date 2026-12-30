@@ -728,6 +728,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-100e5d7c-8c63-42f5-b65c-866121db065b/1/pack.interior3dpack",
    "thumb": "items/a-100e5d7c-8c63-42f5-b65c-866121db065b/1/thumb.jpg"
+  },
+  {
+   "id": "a-f7360590-346b-4c3b-9695-22254ff3d2fc",
+   "name": "Laundry Tower with Washer and Dryer",
+   "type": "Bathroom",
+   "description": "Oak cabinet, 70 × 66 cm and 225 cm high, around a washer and a dryer, with a cupboard on top.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2074931,
+   "sha256": "0b1e1a50b8488851f30cd68f226e727497461abd7f4e0a0e788b207289498975",
+   "updated": "2026-12-30",
+   "pack": "items/a-f7360590-346b-4c3b-9695-22254ff3d2fc/1/pack.interior3dpack",
+   "thumb": "items/a-f7360590-346b-4c3b-9695-22254ff3d2fc/1/thumb.jpg"
   }
  ]
 }
