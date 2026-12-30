@@ -377,6 +377,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7c0b30ce-e306-46b7-8653-ab6ba35841fd/1/pack.interior3dpack",
    "thumb": "items/a-7c0b30ce-e306-46b7-8653-ab6ba35841fd/1/thumb.jpg"
+  },
+  {
+   "id": "a-3edda2ae-3177-4820-8cd6-baf33893084b",
+   "name": "Low Oak Platform Bed",
+   "type": "Beds",
+   "description": "Japanese-style low bed in oak for a 160 × 200 cm mattress, with a low headboard and linen bedding.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4678805,
+   "sha256": "9a4d33925eb6cd764a04c41c52ac124cf1e1cab782ed9f0b55fdf878bbd54389",
+   "updated": "2026-12-30",
+   "pack": "items/a-3edda2ae-3177-4820-8cd6-baf33893084b/1/pack.interior3dpack",
+   "thumb": "items/a-3edda2ae-3177-4820-8cd6-baf33893084b/1/thumb.jpg"
   }
  ]
 }
