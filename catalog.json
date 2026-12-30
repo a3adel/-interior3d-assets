@@ -1274,6 +1274,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-b40c367b-29df-418e-915c-5d20dc0ecdac/1/pack.interior3dpack",
    "thumb": "items/a-b40c367b-29df-418e-915c-5d20dc0ecdac/1/thumb.jpg"
+  },
+  {
+   "id": "a-3010f8e5-b8c7-4f40-8a96-7ee438630743",
+   "name": "Living Room Set",
+   "type": "Room set",
+   "description": "Linen sofa, two olive armchairs, a marble coffee table, a side table, a Berber rug and a floor lamp with a warm light. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 18538435,
+   "sha256": "46a1b0bc6d5fd7812afff4f7ccf4e4f2edf2a1514b1e663a7eefce5860e84c1b",
+   "updated": "2026-12-30",
+   "pack": "items/a-3010f8e5-b8c7-4f40-8a96-7ee438630743/1/pack.interior3dpack",
+   "thumb": "items/a-3010f8e5-b8c7-4f40-8a96-7ee438630743/1/thumb.jpg"
   }
  ]
 }
