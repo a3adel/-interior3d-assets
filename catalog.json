@@ -52,6 +52,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-0cb3592f-2053-4148-a68b-1004cfd848ab/1/pack.interior3dpack",
    "thumb": "items/a-0cb3592f-2053-4148-a68b-1004cfd848ab/1/thumb.jpg"
+  },
+  {
+   "id": "a-c540f45e-13c2-4318-8b18-bd6bc04fbbb2",
+   "name": "Mesh Office Chair",
+   "type": "Seating",
+   "description": "Swivel desk chair with a mesh back, armrests and five castors, for home offices and workplaces.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2800587,
+   "sha256": "c2ed403475d9d6679551d565ca198472e07f47cb0dea483df087588dd41b3621",
+   "updated": "2026-12-30",
+   "pack": "items/a-c540f45e-13c2-4318-8b18-bd6bc04fbbb2/1/pack.interior3dpack",
+   "thumb": "items/a-c540f45e-13c2-4318-8b18-bd6bc04fbbb2/1/thumb.jpg"
   }
  ]
 }
