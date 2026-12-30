@@ -1716,6 +1716,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-341e08b5-9469-454f-b93e-61ea5e1cf0dd/1/pack.interior3dpack",
    "thumb": "items/a-341e08b5-9469-454f-b93e-61ea5e1cf0dd/1/thumb.jpg"
+  },
+  {
+   "id": "a-95c0b441-cf66-475a-8f27-d1fa598f1a48",
+   "name": "Bedside Pendant Pair",
+   "type": "Lighting",
+   "description": "Two slim ribbed glass and brass pendants, 240 cm apart, with a warm light. Set for a 2.8 m ceiling, 140 cm above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 160826,
+   "sha256": "ea31a412262d12844240fa4d92e0ec877805b0a16174cf8948b6999652a2e0c1",
+   "updated": "2026-12-30",
+   "pack": "items/a-95c0b441-cf66-475a-8f27-d1fa598f1a48/1/pack.interior3dpack",
+   "thumb": "items/a-95c0b441-cf66-475a-8f27-d1fa598f1a48/1/thumb.jpg"
   }
  ]
 }
