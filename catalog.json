@@ -1794,6 +1794,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ac9ec933-4028-4e3d-a56a-6401a74d7383/1/pack.interior3dpack",
    "thumb": "items/a-ac9ec933-4028-4e3d-a56a-6401a74d7383/1/thumb.jpg"
+  },
+  {
+   "id": "a-5633b9ea-b860-4dc0-9f32-27b31c52a62f",
+   "name": "Children’s Bedroom Set",
+   "type": "Room set",
+   "description": "Bed for a 90 × 190 cm mattress, desk, chair, toy shelves, round rug and a cloud light. Set for a 2.8 m ceiling. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 11413810,
+   "sha256": "6fd634307e60bd4f6be93f9b8b22d5b993d43398f880da4952aa839b4946a12f",
+   "updated": "2026-12-30",
+   "pack": "items/a-5633b9ea-b860-4dc0-9f32-27b31c52a62f/1/pack.interior3dpack",
+   "thumb": "items/a-5633b9ea-b860-4dc0-9f32-27b31c52a62f/1/thumb.jpg"
   }
  ]
 }
