@@ -884,6 +884,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-097d4fce-f0fe-41ad-b52c-f72eef4b5529/1/pack.interior3dpack",
    "thumb": "items/a-097d4fce-f0fe-41ad-b52c-f72eef4b5529/1/thumb.jpg"
+  },
+  {
+   "id": "a-f66cea12-2edf-4a2a-b343-9223db974d97",
+   "name": "House-Frame Toddler Bed",
+   "type": "Beds",
+   "description": "Low oak bed for a 90 × 190 cm mattress with a house-shaped frame, a side guard and a string of flags.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4525723,
+   "sha256": "4692ebbbf8f488be425fc6c3057ebcf9efbb2a948bf42c93b4b216a1e290f1c3",
+   "updated": "2026-12-30",
+   "pack": "items/a-f66cea12-2edf-4a2a-b343-9223db974d97/1/pack.interior3dpack",
+   "thumb": "items/a-f66cea12-2edf-4a2a-b343-9223db974d97/1/thumb.jpg"
   }
  ]
 }
