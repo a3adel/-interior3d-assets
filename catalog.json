@@ -1638,6 +1638,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-38a9107c-0038-41db-bc6d-ab3071b30835/1/pack.interior3dpack",
    "thumb": "items/a-38a9107c-0038-41db-bc6d-ab3071b30835/1/thumb.jpg"
+  },
+  {
+   "id": "a-427c867c-8ea3-4300-971e-42c76d1f003a",
+   "name": "Children’s Table and Chairs",
+   "type": "Tables",
+   "description": "Round table, 76 cm across and 50 cm high, with four small chairs with ears, paper and pencils. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5031485,
+   "sha256": "b15601e4cd8d8f8165f06090a3eed38a3b26f17e6c28d8b82752f74b0dc21094",
+   "updated": "2026-12-30",
+   "pack": "items/a-427c867c-8ea3-4300-971e-42c76d1f003a/1/pack.interior3dpack",
+   "thumb": "items/a-427c867c-8ea3-4300-971e-42c76d1f003a/1/thumb.jpg"
   }
  ]
 }
