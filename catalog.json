@@ -585,6 +585,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-5c837001-abd6-4e72-ab12-8ed25a30ee94/1/pack.interior3dpack",
    "thumb": "items/a-5c837001-abd6-4e72-ab12-8ed25a30ee94/1/thumb.jpg"
+  },
+  {
+   "id": "a-59d8fbc9-54db-4ecb-a02d-c68b1939ccb8",
+   "name": "Espresso Corner Set",
+   "type": "Kitchen",
+   "description": "Steel espresso machine, a coffee grinder and cups, about 60 cm wide in all. Placed at counter height, 90 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1761326,
+   "sha256": "558d0542d259a621d277c8011fac4969786a130c3e10dcb78d07f387002aec54",
+   "updated": "2026-12-30",
+   "pack": "items/a-59d8fbc9-54db-4ecb-a02d-c68b1939ccb8/1/pack.interior3dpack",
+   "thumb": "items/a-59d8fbc9-54db-4ecb-a02d-c68b1939ccb8/1/thumb.jpg"
   }
  ]
 }
