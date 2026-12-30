@@ -1846,6 +1846,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-0f49aaad-1405-40e6-932b-c9eab8913c69/1/pack.interior3dpack",
    "thumb": "items/a-0f49aaad-1405-40e6-932b-c9eab8913c69/1/thumb.jpg"
+  },
+  {
+   "id": "a-20b2de24-7f27-48eb-b35e-523a7348e149",
+   "name": "Café Table for Two",
+   "type": "Tables",
+   "description": "Round marble top, 70 cm across, with a brass edge on a cast-iron foot. 75 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 384754,
+   "sha256": "e192873fe5684601960a14677982582229a9aedc0e99d1ed46ec2e4262206970",
+   "updated": "2026-12-30",
+   "pack": "items/a-20b2de24-7f27-48eb-b35e-523a7348e149/1/pack.interior3dpack",
+   "thumb": "items/a-20b2de24-7f27-48eb-b35e-523a7348e149/1/thumb.jpg"
   }
  ]
 }
