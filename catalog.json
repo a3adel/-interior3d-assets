@@ -2262,6 +2262,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d05c1a85-c0be-4589-865b-00e841fdbb3f/1/pack.interior3dpack",
    "thumb": "items/a-d05c1a85-c0be-4589-865b-00e841fdbb3f/1/thumb.jpg"
+  },
+  {
+   "id": "a-7d03f5a3-e08c-453d-8307-2fcb4ffdc812",
+   "name": "Examination Couch",
+   "type": "Other",
+   "description": "Padded clinic couch, 65 cm wide, on a white steel frame, with a raised back, a paper roll, a pillow and a step.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4660625,
+   "sha256": "ece13e46fd2c88f17238fe6493c8b101ad4f31c05151d50b47e7da2304e51f4e",
+   "updated": "2026-12-30",
+   "pack": "items/a-7d03f5a3-e08c-453d-8307-2fcb4ffdc812/1/pack.interior3dpack",
+   "thumb": "items/a-7d03f5a3-e08c-453d-8307-2fcb4ffdc812/1/thumb.jpg"
   }
  ]
 }
