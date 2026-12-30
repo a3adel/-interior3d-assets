@@ -1040,6 +1040,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-8d83174b-f33b-46ae-8bea-992a2b276a64/1/pack.interior3dpack",
    "thumb": "items/a-8d83174b-f33b-46ae-8bea-992a2b276a64/1/thumb.jpg"
+  },
+  {
+   "id": "a-6a6277f2-d4e2-477b-b9bd-1cf002176492",
+   "name": "Rope Outdoor Sofa Set",
+   "type": "Outdoor",
+   "description": "Rope sofa, two armchairs and a teak coffee table with ivory cushions, about 350 × 210 cm. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 7597966,
+   "sha256": "cb111296a5a287143b53b66e8c7935b86521932fe8183649911672723b332950",
+   "updated": "2026-12-30",
+   "pack": "items/a-6a6277f2-d4e2-477b-b9bd-1cf002176492/1/pack.interior3dpack",
+   "thumb": "items/a-6a6277f2-d4e2-477b-b9bd-1cf002176492/1/thumb.jpg"
   }
  ]
 }
