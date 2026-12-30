@@ -2197,6 +2197,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-dde1d41e-2886-4052-bee6-f7a0aac32fe0/1/pack.interior3dpack",
    "thumb": "items/a-dde1d41e-2886-4052-bee6-f7a0aac32fe0/1/thumb.jpg"
+  },
+  {
+   "id": "a-8aef6af8-63ca-41f8-b859-bf657743e4a8",
+   "name": "Hanging Acoustic Panels",
+   "type": "Decor",
+   "description": "Six wavy felt fins in sage, moss and sand, 200 × 120 cm in all, to soften the sound of a room. Set for a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 868434,
+   "sha256": "0f21910e988c1c0f75aa8f05fd527f93076e158c90e83d2e648922559dadc4aa",
+   "updated": "2026-12-30",
+   "pack": "items/a-8aef6af8-63ca-41f8-b859-bf657743e4a8/1/pack.interior3dpack",
+   "thumb": "items/a-8aef6af8-63ca-41f8-b859-bf657743e4a8/1/thumb.jpg"
   }
  ]
 }
