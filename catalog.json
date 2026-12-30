@@ -416,6 +416,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-870e0f82-4a62-4ac4-982d-62ca7693008b/1/pack.interior3dpack",
    "thumb": "items/a-870e0f82-4a62-4ac4-982d-62ca7693008b/1/thumb.jpg"
+  },
+  {
+   "id": "a-8cb68a90-bfd0-4cda-8be9-00d6d3f317fc",
+   "name": "Rattan Sideboard",
+   "type": "Storage",
+   "description": "Oak sideboard, 160 × 42 cm, with four woven cane doors and brass knobs.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2298440,
+   "sha256": "de0bf68fdbf8f5d4c4a06ef88c63c6daa3f9343c87c1151667faa62824fa0a9a",
+   "updated": "2026-12-30",
+   "pack": "items/a-8cb68a90-bfd0-4cda-8be9-00d6d3f317fc/1/pack.interior3dpack",
+   "thumb": "items/a-8cb68a90-bfd0-4cda-8be9-00d6d3f317fc/1/thumb.jpg"
   }
  ]
 }
