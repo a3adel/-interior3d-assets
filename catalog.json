@@ -1677,6 +1677,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-80bb8664-8b79-4c29-b7b7-0c3107fb592e/1/pack.interior3dpack",
    "thumb": "items/a-80bb8664-8b79-4c29-b7b7-0c3107fb592e/1/thumb.jpg"
+  },
+  {
+   "id": "a-149142e5-4fb0-461e-9f2a-66265b09c564",
+   "name": "Tall Seven-Drawer Chest",
+   "type": "Storage",
+   "description": "Narrow chest in ink blue with a walnut top and brass knobs, 62 × 43 cm and 130 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1431280,
+   "sha256": "aee7198f38deb9ab41829840fa3dc74126e960586870a9193c59a88345fa4328",
+   "updated": "2026-12-30",
+   "pack": "items/a-149142e5-4fb0-461e-9f2a-66265b09c564/1/pack.interior3dpack",
+   "thumb": "items/a-149142e5-4fb0-461e-9f2a-66265b09c564/1/thumb.jpg"
   }
  ]
 }
