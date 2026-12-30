@@ -208,6 +208,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-c4c9b0ea-ac43-446c-afce-d9464c0d7975/1/pack.interior3dpack",
    "thumb": "items/a-c4c9b0ea-ac43-446c-afce-d9464c0d7975/1/thumb.jpg"
+  },
+  {
+   "id": "a-4f4f9143-f351-41ce-8662-f8a55679da05",
+   "name": "Marble Kitchen Island",
+   "type": "Kitchen",
+   "description": "Kitchen island, 220 × 95 cm, with waterfall marble, a slatted walnut front with space for stools, and nine drawers behind.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2117079,
+   "sha256": "9027dcfcd8405874bd8f5077df9bdef9bc75ee790b70d8883786230ca455fe66",
+   "updated": "2026-12-30",
+   "pack": "items/a-4f4f9143-f351-41ce-8662-f8a55679da05/1/pack.interior3dpack",
+   "thumb": "items/a-4f4f9143-f351-41ce-8662-f8a55679da05/1/thumb.jpg"
   }
  ]
 }
