@@ -650,6 +650,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-dd391bb0-9ad4-428a-b002-2a0abcf0b936/1/pack.interior3dpack",
    "thumb": "items/a-dd391bb0-9ad4-428a-b002-2a0abcf0b936/1/thumb.jpg"
+  },
+  {
+   "id": "a-08e96ea2-331f-422a-9d26-c7f9c24d1bf2",
+   "name": "Rainfall Shower Set",
+   "type": "Bathroom",
+   "description": "Brass wall shower with a 25 cm rain head, a hand shower and a mixer. Placed with the mixer 1.05 m above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 420075,
+   "sha256": "8aaa54fd1a54e9a2b84b39ca9371a3f8ac279362c7f75517a185f55b834e48f0",
+   "updated": "2026-12-30",
+   "pack": "items/a-08e96ea2-331f-422a-9d26-c7f9c24d1bf2/1/pack.interior3dpack",
+   "thumb": "items/a-08e96ea2-331f-422a-9d26-c7f9c24d1bf2/1/thumb.jpg"
   }
  ]
 }
