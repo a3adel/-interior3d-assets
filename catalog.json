@@ -1313,6 +1313,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6d3e16eb-159c-4218-9dec-f04b04da06ec/1/pack.interior3dpack",
    "thumb": "items/a-6d3e16eb-159c-4218-9dec-f04b04da06ec/1/thumb.jpg"
+  },
+  {
+   "id": "a-6778c3d9-b944-4af0-942d-1291af5c2353",
+   "name": "Neoclassic Armchair Pair",
+   "type": "Seating",
+   "description": "Two cream and gold armchairs in champagne jacquard, 82 cm wide each, that match the neoclassic sofa. Each moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4060154,
+   "sha256": "250cecaa3dfc9388373e5e40d6e7a386dc6f47eda6bda524403b9bb41196873d",
+   "updated": "2026-12-30",
+   "pack": "items/a-6778c3d9-b944-4af0-942d-1291af5c2353/1/pack.interior3dpack",
+   "thumb": "items/a-6778c3d9-b944-4af0-942d-1291af5c2353/1/thumb.jpg"
   }
  ]
 }
