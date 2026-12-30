@@ -1352,6 +1352,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-b4aaac65-5eb3-4ec7-8230-58555839b89b/1/pack.interior3dpack",
    "thumb": "items/a-b4aaac65-5eb3-4ec7-8230-58555839b89b/1/thumb.jpg"
+  },
+  {
+   "id": "a-bd15a154-01f4-4c54-a3ec-8f8a5af48b6b",
+   "name": "Neoclassic Dining Table for 8",
+   "type": "Tables",
+   "description": "Marble table, 240 × 110 cm, on a cream frame with gold flowers and fluted legs. Seats eight.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1203877,
+   "sha256": "a708282c437a3f022751309cbabe4c1b22f0e5db52af4ceb6151019e09cd390e",
+   "updated": "2026-12-30",
+   "pack": "items/a-bd15a154-01f4-4c54-a3ec-8f8a5af48b6b/1/pack.interior3dpack",
+   "thumb": "items/a-bd15a154-01f4-4c54-a3ec-8f8a5af48b6b/1/thumb.jpg"
   }
  ]
 }
