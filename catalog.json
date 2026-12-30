@@ -1976,6 +1976,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d416b4b0-db1e-47e0-a244-eb13d99ce90a/1/pack.interior3dpack",
    "thumb": "items/a-d416b4b0-db1e-47e0-a244-eb13d99ce90a/1/thumb.jpg"
+  },
+  {
+   "id": "a-4b69da70-c688-486a-80f8-ee975cfd11fd",
+   "name": "Glass Jewellery Counter",
+   "type": "Storage",
+   "description": "Lit glass showcase on a walnut base, 120 × 55 cm and 97 cm high, with necklaces, rings and bangles and three doors at the back.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4027256,
+   "sha256": "8017f394c6d68d65cc322c064edcb531f0622d26822c1f539927bf9a020c66b8",
+   "updated": "2026-12-30",
+   "pack": "items/a-4b69da70-c688-486a-80f8-ee975cfd11fd/1/pack.interior3dpack",
+   "thumb": "items/a-4b69da70-c688-486a-80f8-ee975cfd11fd/1/thumb.jpg"
   }
  ]
 }
