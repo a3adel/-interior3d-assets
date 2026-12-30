@@ -1027,6 +1027,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-052ad960-644c-41d1-9f8e-598aaec4eb31/1/pack.interior3dpack",
    "thumb": "items/a-052ad960-644c-41d1-9f8e-598aaec4eb31/1/thumb.jpg"
+  },
+  {
+   "id": "a-8d83174b-f33b-46ae-8bea-992a2b276a64",
+   "name": "Play Tent and Rug",
+   "type": "Other",
+   "description": "Children’s canvas tent, 112 × 112 cm and 170 cm high, on a round rug 190 cm across, with a floor cushion and flags.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5602106,
+   "sha256": "29711abd606cc2f99fcc745356c8f39aaa9b2da26b442e4a1b89a08694c85af7",
+   "updated": "2026-12-30",
+   "pack": "items/a-8d83174b-f33b-46ae-8bea-992a2b276a64/1/pack.interior3dpack",
+   "thumb": "items/a-8d83174b-f33b-46ae-8bea-992a2b276a64/1/thumb.jpg"
   }
  ]
 }
