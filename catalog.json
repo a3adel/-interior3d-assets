@@ -390,6 +390,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-3edda2ae-3177-4820-8cd6-baf33893084b/1/pack.interior3dpack",
    "thumb": "items/a-3edda2ae-3177-4820-8cd6-baf33893084b/1/thumb.jpg"
+  },
+  {
+   "id": "a-c12233d2-dd28-42d4-b7c9-6632f030c458",
+   "name": "Storage Bed, Single",
+   "type": "Beds",
+   "description": "Single bed for a 120 × 200 cm mattress, with three drawers on its right side, seen from the foot, and a padded headboard.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2993360,
+   "sha256": "5a80f3df14dcf51331cbbe721d6cca4c2d48248a3bbbbb70b4b8973d211618ed",
+   "updated": "2026-12-30",
+   "pack": "items/a-c12233d2-dd28-42d4-b7c9-6632f030c458/1/pack.interior3dpack",
+   "thumb": "items/a-c12233d2-dd28-42d4-b7c9-6632f030c458/1/thumb.jpg"
   }
  ]
 }
