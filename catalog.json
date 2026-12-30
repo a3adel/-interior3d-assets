@@ -481,6 +481,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-07ed860f-e06c-4905-a95d-84017c8637cd/1/pack.interior3dpack",
    "thumb": "items/a-07ed860f-e06c-4905-a95d-84017c8637cd/1/thumb.jpg"
+  },
+  {
+   "id": "a-57e2c952-7b8f-424d-acd4-126e38e4a53e",
+   "name": "Ceramic Table Lamp",
+   "type": "Lighting",
+   "description": "Bedside lamp, 49 cm high, with a round ceramic base, a linen shade and a warm light. Copy it for a pair.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2708660,
+   "sha256": "aba8ede52ea0a4d2f571f46fbc9746bb0e49f50de52440013fc59fcc599f4f57",
+   "updated": "2026-12-30",
+   "pack": "items/a-57e2c952-7b8f-424d-acd4-126e38e4a53e/1/pack.interior3dpack",
+   "thumb": "items/a-57e2c952-7b8f-424d-acd4-126e38e4a53e/1/thumb.jpg"
   }
  ]
 }
