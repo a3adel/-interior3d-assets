@@ -2093,6 +2093,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7b4d18e4-c6c2-4fad-89f7-d939be55f468/1/pack.interior3dpack",
    "thumb": "items/a-7b4d18e4-c6c2-4fad-89f7-d939be55f468/1/thumb.jpg"
+  },
+  {
+   "id": "a-6278c35a-535f-4958-bbf2-22c9408a432c",
+   "name": "High-Back Office Sofa Pod",
+   "type": "Seating",
+   "description": "Two-seat sofa, 150 × 78 cm, with sound-absorbing felt walls 139 cm high, for quiet talks in open offices.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5042156,
+   "sha256": "b46a651a44ff147ecd75250317a921696691c9742ca36cb1d67fc8984f6f8896",
+   "updated": "2026-12-30",
+   "pack": "items/a-6278c35a-535f-4958-bbf2-22c9408a432c/1/pack.interior3dpack",
+   "thumb": "items/a-6278c35a-535f-4958-bbf2-22c9408a432c/1/thumb.jpg"
   }
  ]
 }
