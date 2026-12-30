@@ -663,6 +663,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-08e96ea2-331f-422a-9d26-c7f9c24d1bf2/1/pack.interior3dpack",
    "thumb": "items/a-08e96ea2-331f-422a-9d26-c7f9c24d1bf2/1/thumb.jpg"
+  },
+  {
+   "id": "a-bc326a26-afe2-47d6-a26a-ee3d35a369fc",
+   "name": "Walk-in Shower Screen",
+   "type": "Bathroom",
+   "description": "Fixed glass panel, 120 × 200 cm, in a black frame with slim bars and a brace to the wall.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 64091,
+   "sha256": "d4fca40f437c25a88e751eb88783a0928e37fefaa6a392aeaf09c5b2a9015019",
+   "updated": "2026-12-30",
+   "pack": "items/a-bc326a26-afe2-47d6-a26a-ee3d35a369fc/1/pack.interior3dpack",
+   "thumb": "items/a-bc326a26-afe2-47d6-a26a-ee3d35a369fc/1/thumb.jpg"
   }
  ]
 }
