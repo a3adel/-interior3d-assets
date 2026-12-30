@@ -676,6 +676,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-bc326a26-afe2-47d6-a26a-ee3d35a369fc/1/pack.interior3dpack",
    "thumb": "items/a-bc326a26-afe2-47d6-a26a-ee3d35a369fc/1/thumb.jpg"
+  },
+  {
+   "id": "a-5b8d32c9-44be-4018-bc19-6d4b05f5db56",
+   "name": "Stone Pedestal Basin",
+   "type": "Bathroom",
+   "description": "Free-standing round basin in light limestone, 40 cm across and 85 cm high. Add a wall or floor tap.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 234225,
+   "sha256": "0ff16932353cf8c81bd9688083a2bf6da3bf9ab324625b9cc1bdf2a3418d8edc",
+   "updated": "2026-12-30",
+   "pack": "items/a-5b8d32c9-44be-4018-bc19-6d4b05f5db56/1/pack.interior3dpack",
+   "thumb": "items/a-5b8d32c9-44be-4018-bc19-6d4b05f5db56/1/thumb.jpg"
   }
  ]
 }
