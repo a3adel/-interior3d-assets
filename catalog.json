@@ -845,6 +845,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-985a0222-b220-4b11-98d1-907f972e5e9e/1/pack.interior3dpack",
    "thumb": "items/a-985a0222-b220-4b11-98d1-907f972e5e9e/1/thumb.jpg"
+  },
+  {
+   "id": "a-b7bde755-7189-4312-a8a0-5ff4bdb67f52",
+   "name": "Waiting Room Bench Seats",
+   "type": "Seating",
+   "description": "Four joined seats in petrol leather with armrests, on a steel beam, 236 cm wide. For clinics and offices.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3469177,
+   "sha256": "1ea9703dfc7afd8a6f4bf44d56e852701fc9d071e829f73dd86f65fd0129023f",
+   "updated": "2026-12-30",
+   "pack": "items/a-b7bde755-7189-4312-a8a0-5ff4bdb67f52/1/pack.interior3dpack",
+   "thumb": "items/a-b7bde755-7189-4312-a8a0-5ff4bdb67f52/1/thumb.jpg"
   }
  ]
 }
