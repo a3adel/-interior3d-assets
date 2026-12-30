@@ -1053,6 +1053,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6a6277f2-d4e2-477b-b9bd-1cf002176492/1/pack.interior3dpack",
    "thumb": "items/a-6a6277f2-d4e2-477b-b9bd-1cf002176492/1/thumb.jpg"
+  },
+  {
+   "id": "a-90ab0374-8cf0-4718-b9c9-df65a6faaef3",
+   "name": "Outdoor Dining Set for Six",
+   "type": "Outdoor",
+   "description": "Slatted teak table, 200 × 95 cm, with six armchairs and seat pads. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5941215,
+   "sha256": "5e1fa17b7335266660c8f3eaff4b355bfc9d736e3c5da836cbdfb502b3ef2200",
+   "updated": "2026-12-30",
+   "pack": "items/a-90ab0374-8cf0-4718-b9c9-df65a6faaef3/1/pack.interior3dpack",
+   "thumb": "items/a-90ab0374-8cf0-4718-b9c9-df65a6faaef3/1/thumb.jpg"
   }
  ]
 }
