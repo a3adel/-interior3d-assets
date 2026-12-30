@@ -1859,6 +1859,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-20b2de24-7f27-48eb-b35e-523a7348e149/1/pack.interior3dpack",
    "thumb": "items/a-20b2de24-7f27-48eb-b35e-523a7348e149/1/thumb.jpg"
+  },
+  {
+   "id": "a-33882458-3bf5-4c26-8204-81c1f64f71bf",
+   "name": "High Communal Table",
+   "type": "Tables",
+   "description": "Oak table on black steel legs, 240 × 80 cm and 105 cm high, with eight stools and three small vases. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3342119,
+   "sha256": "9161d27532d32fff56b6a72a4b2520f320e5c6796f02de92110994504c3bd32b",
+   "updated": "2026-12-30",
+   "pack": "items/a-33882458-3bf5-4c26-8204-81c1f64f71bf/1/pack.interior3dpack",
+   "thumb": "items/a-33882458-3bf5-4c26-8204-81c1f64f71bf/1/thumb.jpg"
   }
  ]
 }
