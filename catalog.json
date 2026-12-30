@@ -1742,6 +1742,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-8e68c4cf-3e94-4f04-baab-d5ab03141140/1/pack.interior3dpack",
    "thumb": "items/a-8e68c4cf-3e94-4f04-baab-d5ab03141140/1/thumb.jpg"
+  },
+  {
+   "id": "a-8908dbbd-3fd2-4111-ab02-65cae56ef529",
+   "name": "Paper Lantern Floor Lamp",
+   "type": "Lighting",
+   "description": "Ribbed paper column in three soft curves on a black base, 149 cm high, with a warm light.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 640352,
+   "sha256": "5e291a8cf8919c83325cc42903cda8e07635ec239d26b38e9e7aed0b54f74108",
+   "updated": "2026-12-30",
+   "pack": "items/a-8908dbbd-3fd2-4111-ab02-65cae56ef529/1/pack.interior3dpack",
+   "thumb": "items/a-8908dbbd-3fd2-4111-ab02-65cae56ef529/1/thumb.jpg"
   }
  ]
 }
