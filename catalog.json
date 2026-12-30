@@ -533,6 +533,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-4c75fb60-f7df-4d6c-8613-d37a14ec4a0c/1/pack.interior3dpack",
    "thumb": "items/a-4c75fb60-f7df-4d6c-8613-d37a14ec4a0c/1/thumb.jpg"
+  },
+  {
+   "id": "a-c9349e68-3c5c-4bd0-a88f-436b45561302",
+   "name": "Built-in Breakfast Nook",
+   "type": "Seating",
+   "description": "Corner bench, 180 × 160 cm, with oak storage below, linen cushions and a round marble table, 88 cm across. Seats five.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 7104083,
+   "sha256": "1e3f70d74e40783eeb064d695a4b2d4d8ab1f49878a2d82bb78dea3182930b50",
+   "updated": "2026-12-30",
+   "pack": "items/a-c9349e68-3c5c-4bd0-a88f-436b45561302/1/pack.interior3dpack",
+   "thumb": "items/a-c9349e68-3c5c-4bd0-a88f-436b45561302/1/thumb.jpg"
   }
  ]
 }
