@@ -1898,6 +1898,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ff8b08f8-6156-4174-b917-df075f3ab0c0/1/pack.interior3dpack",
    "thumb": "items/a-ff8b08f8-6156-4174-b917-df075f3ab0c0/1/thumb.jpg"
+  },
+  {
+   "id": "a-0c251adc-e986-4944-b9a3-315059222bad",
+   "name": "Two-Group Espresso Machine",
+   "type": "Kitchen",
+   "description": "Professional steel machine, 75 cm wide, with cups warming on top and a coffee grinder beside it. Placed at counter height, 92 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2098747,
+   "sha256": "941b25d684f6d1c1bd0b3c5d7af8f3da25dbdebc109d9bbde21c4613545cf4c1",
+   "updated": "2026-12-30",
+   "pack": "items/a-0c251adc-e986-4944-b9a3-315059222bad/1/pack.interior3dpack",
+   "thumb": "items/a-0c251adc-e986-4944-b9a3-315059222bad/1/thumb.jpg"
   }
  ]
 }
