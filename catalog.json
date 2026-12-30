@@ -559,6 +559,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-3ee91167-f9c5-49ae-8991-10c44448d916/1/pack.interior3dpack",
    "thumb": "items/a-3ee91167-f9c5-49ae-8991-10c44448d916/1/thumb.jpg"
+  },
+  {
+   "id": "a-37d200b4-69cd-4d82-9f92-059bec33f3d3",
+   "name": "Double Undermount Sink",
+   "type": "Kitchen",
+   "description": "Steel sink with two bowls, 80 × 45 cm and 20 cm deep, with a roll-up drainer and a floor grid. Placed with its rim 90 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 243027,
+   "sha256": "5e93fb9facd10a56d8fc748197d97d8b495152e508d6336cebd910866d8355d1",
+   "updated": "2026-12-30",
+   "pack": "items/a-37d200b4-69cd-4d82-9f92-059bec33f3d3/1/pack.interior3dpack",
+   "thumb": "items/a-37d200b4-69cd-4d82-9f92-059bec33f3d3/1/thumb.jpg"
   }
  ]
 }
