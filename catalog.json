@@ -1,4 +1,18 @@
 {
  "catalog": 1,
- "items": []
+ "items": [
+  {
+   "id": "a-6f7af69e-5598-4624-b5dc-f869035efc2a",
+   "name": "Corner Sofa with Chaise",
+   "type": "Seating",
+   "description": "L-shaped linen sofa, 280 × 165 cm, with loose cushions and a terracotta pillow. The chaise is on the right, seen from the front.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3707591,
+   "sha256": "d63c50dcb20d3a2fee97ac81f90f633063c91ffb51c104a19f65050c67cb8501",
+   "updated": "2026-12-30",
+   "pack": "items/a-6f7af69e-5598-4624-b5dc-f869035efc2a/1/pack.interior3dpack",
+   "thumb": "items/a-6f7af69e-5598-4624-b5dc-f869035efc2a/1/thumb.jpg"
+  }
+ ]
 }
