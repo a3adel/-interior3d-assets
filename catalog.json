@@ -442,6 +442,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-75ddbfb6-6937-4e45-9ce2-3eaa768e64b4/1/pack.interior3dpack",
    "thumb": "items/a-75ddbfb6-6937-4e45-9ce2-3eaa768e64b4/1/thumb.jpg"
+  },
+  {
+   "id": "a-d7448ebe-b4d0-4f7d-8b43-2214b06d5914",
+   "name": "Rattan Dome Pendant",
+   "type": "Lighting",
+   "description": "Woven rattan dome, 50 cm across, on a black cable, with a warm light. Set for a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1124903,
+   "sha256": "d2819d9a317eafb54977d98a3c947696e18836196807202fb902e110b5655ee5",
+   "updated": "2026-12-30",
+   "pack": "items/a-d7448ebe-b4d0-4f7d-8b43-2214b06d5914/1/pack.interior3dpack",
+   "thumb": "items/a-d7448ebe-b4d0-4f7d-8b43-2214b06d5914/1/thumb.jpg"
   }
  ]
 }
