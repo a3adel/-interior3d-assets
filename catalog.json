@@ -312,6 +312,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ede60465-82d9-457e-a765-33f8c887bcd3/1/pack.interior3dpack",
    "thumb": "items/a-ede60465-82d9-457e-a765-33f8c887bcd3/1/thumb.jpg"
+  },
+  {
+   "id": "a-e5449e35-20a1-4b7f-9755-4faf00d22842",
+   "name": "Entrance Bench with Storage",
+   "type": "Seating",
+   "description": "Oak bench, 120 × 38 cm, with a linen cushion over two shoe shelves.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4068833,
+   "sha256": "482de1e21898e8ff8a08f2b4a86dba41961ba6284cf6fa7383c7e5f29a254283",
+   "updated": "2026-12-30",
+   "pack": "items/a-e5449e35-20a1-4b7f-9755-4faf00d22842/1/pack.interior3dpack",
+   "thumb": "items/a-e5449e35-20a1-4b7f-9755-4faf00d22842/1/thumb.jpg"
   }
  ]
 }
