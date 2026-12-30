@@ -429,6 +429,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-8cb68a90-bfd0-4cda-8be9-00d6d3f317fc/1/pack.interior3dpack",
    "thumb": "items/a-8cb68a90-bfd0-4cda-8be9-00d6d3f317fc/1/thumb.jpg"
+  },
+  {
+   "id": "a-75ddbfb6-6937-4e45-9ce2-3eaa768e64b4",
+   "name": "Glass Display Cabinet",
+   "type": "Storage",
+   "description": "Lit display cabinet, 90 × 200 cm, with a black frame, glass doors and shelves, and a few vases and bowls.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 758472,
+   "sha256": "d62f95acc760f3444c8f95c6036bb5cc46e4f53c4c109bb45a139e47ec523d92",
+   "updated": "2026-12-30",
+   "pack": "items/a-75ddbfb6-6937-4e45-9ce2-3eaa768e64b4/1/pack.interior3dpack",
+   "thumb": "items/a-75ddbfb6-6937-4e45-9ce2-3eaa768e64b4/1/thumb.jpg"
   }
  ]
 }
