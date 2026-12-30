@@ -1911,6 +1911,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-0c251adc-e986-4944-b9a3-315059222bad/1/pack.interior3dpack",
    "thumb": "items/a-0c251adc-e986-4944-b9a3-315059222bad/1/thumb.jpg"
+  },
+  {
+   "id": "a-14d26010-3a5c-4dc7-aa6c-708910554043",
+   "name": "Drinks Display Fridge",
+   "type": "Kitchen",
+   "description": "Tall black fridge with a glass door, 70 × 70 cm and 200 cm high, filled with bottles and cans and lit inside.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 871466,
+   "sha256": "43a7b36991cfe8ac832d7bf35a1c807135b37eb979f85da3a3ab89099a838224",
+   "updated": "2026-12-30",
+   "pack": "items/a-14d26010-3a5c-4dc7-aa6c-708910554043/1/pack.interior3dpack",
+   "thumb": "items/a-14d26010-3a5c-4dc7-aa6c-708910554043/1/thumb.jpg"
   }
  ]
 }
