@@ -143,6 +143,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-43fed429-aa85-43eb-afc3-7e9bb606055e/1/pack.interior3dpack",
    "thumb": "items/a-43fed429-aa85-43eb-afc3-7e9bb606055e/1/thumb.jpg"
+  },
+  {
+   "id": "a-9aa05508-52a1-4480-b33d-b0afd86858d6",
+   "name": "Slim Shoe Cabinet",
+   "type": "Storage",
+   "description": "Shallow shoe cabinet for an entrance or corridor, 90 × 110 cm and only 22 cm deep, with six flaps.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1716212,
+   "sha256": "c06575b0a775a79fd5cfe0f4682fcbcabf4913ce357916e58171b6887db8cd99",
+   "updated": "2026-12-30",
+   "pack": "items/a-9aa05508-52a1-4480-b33d-b0afd86858d6/1/pack.interior3dpack",
+   "thumb": "items/a-9aa05508-52a1-4480-b33d-b0afd86858d6/1/thumb.jpg"
   }
  ]
 }
