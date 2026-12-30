@@ -546,6 +546,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-c9349e68-3c5c-4bd0-a88f-436b45561302/1/pack.interior3dpack",
    "thumb": "items/a-c9349e68-3c5c-4bd0-a88f-436b45561302/1/thumb.jpg"
+  },
+  {
+   "id": "a-3ee91167-f9c5-49ae-8991-10c44448d916",
+   "name": "Pull-out Kitchen Mixer Tap",
+   "type": "Kitchen",
+   "description": "Tall kitchen tap in brushed steel with a pull-out spray and a side lever, 44 cm high. Placed at counter height, 90 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 257606,
+   "sha256": "9fb0bb865f188133d45072fbf1d34a4d7d08a2a00b0bf984428e2eb75aedf149",
+   "updated": "2026-12-30",
+   "pack": "items/a-3ee91167-f9c5-49ae-8991-10c44448d916/1/pack.interior3dpack",
+   "thumb": "items/a-3ee91167-f9c5-49ae-8991-10c44448d916/1/thumb.jpg"
   }
  ]
 }
