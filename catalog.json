@@ -273,6 +273,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-2d747069-7937-43e4-9329-0274f1478e1b/1/pack.interior3dpack",
    "thumb": "items/a-2d747069-7937-43e4-9329-0274f1478e1b/1/thumb.jpg"
+  },
+  {
+   "id": "a-144b478c-e008-4474-9e67-60e86cdfdb24",
+   "name": "Leather Recliner Armchair",
+   "type": "Seating",
+   "description": "Padded recliner in cognac leather, shown leaning back with the footrest up. 102 cm wide.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2879989,
+   "sha256": "392adc3b03f5d69dd86400c44a9b9932b0fa59a4373c327cbe37720ce162a423",
+   "updated": "2026-12-30",
+   "pack": "items/a-144b478c-e008-4474-9e67-60e86cdfdb24/1/pack.interior3dpack",
+   "thumb": "items/a-144b478c-e008-4474-9e67-60e86cdfdb24/1/thumb.jpg"
   }
  ]
 }
