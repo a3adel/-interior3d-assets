@@ -871,6 +871,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-10b324e2-5f7d-4601-b8fd-f9de7618b65f/1/pack.interior3dpack",
    "thumb": "items/a-10b324e2-5f7d-4601-b8fd-f9de7618b65f/1/thumb.jpg"
+  },
+  {
+   "id": "a-097d4fce-f0fe-41ad-b52c-f72eef4b5529",
+   "name": "Gaming Chair",
+   "type": "Seating",
+   "description": "High-back swivel chair in black and orange leather, with side bolsters, head and back pillows and five castors.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3595546,
+   "sha256": "054ac3330126e323ad9c03343378e9e56d323648b3d05b8080ddecd4c3c91c67",
+   "updated": "2026-12-30",
+   "pack": "items/a-097d4fce-f0fe-41ad-b52c-f72eef4b5529/1/pack.interior3dpack",
+   "thumb": "items/a-097d4fce-f0fe-41ad-b52c-f72eef4b5529/1/thumb.jpg"
   }
  ]
 }
