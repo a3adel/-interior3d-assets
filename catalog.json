@@ -2002,6 +2002,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7acdc2a9-a4bc-42c8-9fce-73d620495bc9/1/pack.interior3dpack",
    "thumb": "items/a-7acdc2a9-a4bc-42c8-9fce-73d620495bc9/1/thumb.jpg"
+  },
+  {
+   "id": "a-890be94d-7fa9-41df-95d8-914ddf857d73",
+   "name": "Pair of Dressed Mannequins",
+   "type": "Decor",
+   "description": "Two shop mannequins on round steel bases, one in a black abaya with gold trim and a scarf, one in a navy suit. Each moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5168124,
+   "sha256": "078fb7559b985d3d888b09afd142dccf45275cd7566d8c7fc2cb78d2ba9b8bbe",
+   "updated": "2026-12-30",
+   "pack": "items/a-890be94d-7fa9-41df-95d8-914ddf857d73/1/pack.interior3dpack",
+   "thumb": "items/a-890be94d-7fa9-41df-95d8-914ddf857d73/1/thumb.jpg"
   }
  ]
 }
