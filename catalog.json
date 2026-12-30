@@ -1105,6 +1105,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-fb507576-dddf-4a0b-82c6-01822b3c08c1/1/pack.interior3dpack",
    "thumb": "items/a-fb507576-dddf-4a0b-82c6-01822b3c08c1/1/thumb.jpg"
+  },
+  {
+   "id": "a-ed65daac-7cb6-490f-b667-eeecb13c5e70",
+   "name": "Outdoor Bar with Stools",
+   "type": "Outdoor",
+   "description": "Teak bar, 140 × 55 cm and 110 cm high, with a foot rail, bottles and two stools. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3869520,
+   "sha256": "11e7e6114cddd904bcab7aa4fa1a75997ca9ce89042a62f3e0c3da47c19d2f58",
+   "updated": "2026-12-30",
+   "pack": "items/a-ed65daac-7cb6-490f-b667-eeecb13c5e70/1/pack.interior3dpack",
+   "thumb": "items/a-ed65daac-7cb6-490f-b667-eeecb13c5e70/1/thumb.jpg"
   }
  ]
 }
