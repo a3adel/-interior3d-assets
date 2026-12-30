@@ -1664,6 +1664,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f050492f-48f4-494d-b8cf-4b090125b429/1/pack.interior3dpack",
    "thumb": "items/a-f050492f-48f4-494d-b8cf-4b090125b429/1/thumb.jpg"
+  },
+  {
+   "id": "a-80bb8664-8b79-4c29-b7b7-0c3107fb592e",
+   "name": "Open Walk-in Wardrobe",
+   "type": "Storage",
+   "description": "Open oak wardrobe, 240 × 55 cm and 230 cm high, in four bays with clothes, shoes, bags, four drawers and hidden light.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 13395944,
+   "sha256": "7fdb028c68a6aba85bfc861e5192b86f6c1e44e3d4d5bdec378a724f02ce1ca1",
+   "updated": "2026-12-30",
+   "pack": "items/a-80bb8664-8b79-4c29-b7b7-0c3107fb592e/1/pack.interior3dpack",
+   "thumb": "items/a-80bb8664-8b79-4c29-b7b7-0c3107fb592e/1/thumb.jpg"
   }
  ]
 }
