@@ -2015,6 +2015,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-890be94d-7fa9-41df-95d8-914ddf857d73/1/pack.interior3dpack",
    "thumb": "items/a-890be94d-7fa9-41df-95d8-914ddf857d73/1/thumb.jpg"
+  },
+  {
+   "id": "a-cf19c500-c0c9-40bb-b915-bf7a4ff21628",
+   "name": "Chalk Menu Board",
+   "type": "Decor",
+   "description": "Oak-framed blackboard, 120 × 80 cm, with chalk drawings of cups and cakes, and lines where the words go. Placed 120 cm above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4225190,
+   "sha256": "872f242f4f17c395623ca19ea7aaef1844db263307bc683459c6cef84d0124e1",
+   "updated": "2026-12-30",
+   "pack": "items/a-cf19c500-c0c9-40bb-b915-bf7a4ff21628/1/pack.interior3dpack",
+   "thumb": "items/a-cf19c500-c0c9-40bb-b915-bf7a4ff21628/1/thumb.jpg"
   }
  ]
 }
