@@ -572,6 +572,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-37d200b4-69cd-4d82-9f92-059bec33f3d3/1/pack.interior3dpack",
    "thumb": "items/a-37d200b4-69cd-4d82-9f92-059bec33f3d3/1/thumb.jpg"
+  },
+  {
+   "id": "a-5c837001-abd6-4e72-ab12-8ed25a30ee94",
+   "name": "Island Range Hood",
+   "type": "Kitchen",
+   "description": "Ceiling hood in brushed steel and glass, 90 × 60 cm, with working light. Set for a 2.8 m ceiling, 75 cm above a 90 cm counter.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 194957,
+   "sha256": "ef6997d01d8865a92333fa1e98675f9890c90cdb487d87fa3981329ba7e77170",
+   "updated": "2026-12-30",
+   "pack": "items/a-5c837001-abd6-4e72-ab12-8ed25a30ee94/1/pack.interior3dpack",
+   "thumb": "items/a-5c837001-abd6-4e72-ab12-8ed25a30ee94/1/thumb.jpg"
   }
  ]
 }
