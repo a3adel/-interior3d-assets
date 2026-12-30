@@ -936,6 +936,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-8d6b1285-f307-41a8-b123-b8f917836791/1/pack.interior3dpack",
    "thumb": "items/a-8d6b1285-f307-41a8-b123-b8f917836791/1/thumb.jpg"
+  },
+  {
+   "id": "a-88f9a126-b6f9-4844-a856-f7df4cd23511",
+   "name": "Entrance Hall Coat Stand",
+   "type": "Storage",
+   "description": "Walnut coat stand, 180 cm high, with eight curved hooks tipped in brass.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1684561,
+   "sha256": "d0c139fe505a8a95b2c239bee85445c55bd3bbb25b8b117a9b0f460f2a02939b",
+   "updated": "2026-12-30",
+   "pack": "items/a-88f9a126-b6f9-4844-a856-f7df4cd23511/1/pack.interior3dpack",
+   "thumb": "items/a-88f9a126-b6f9-4844-a856-f7df4cd23511/1/thumb.jpg"
   }
  ]
 }
