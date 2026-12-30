@@ -1456,6 +1456,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d46a038a-7a10-4e68-bc34-d4319f2e371a/1/pack.interior3dpack",
    "thumb": "items/a-d46a038a-7a10-4e68-bc34-d4319f2e371a/1/thumb.jpg"
+  },
+  {
+   "id": "a-56764eba-2ec3-4073-95cb-74659f779170",
+   "name": "Ramadan Lantern",
+   "type": "Lighting",
+   "description": "Six-sided brass fanous with red, blue, green and amber glass, a crescent on top and a warm light, 70 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 932129,
+   "sha256": "1c603c4634cf592690441c7fa5102d2ee08c1d7c779b599f5e4e9a533b914862",
+   "updated": "2026-12-30",
+   "pack": "items/a-56764eba-2ec3-4073-95cb-74659f779170/1/pack.interior3dpack",
+   "thumb": "items/a-56764eba-2ec3-4073-95cb-74659f779170/1/thumb.jpg"
   }
  ]
 }
