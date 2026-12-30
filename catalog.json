@@ -1495,6 +1495,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-8f59306a-d2e8-4411-b12e-c144f03d8d5e/1/pack.interior3dpack",
    "thumb": "items/a-8f59306a-d2e8-4411-b12e-c144f03d8d5e/1/thumb.jpg"
+  },
+  {
+   "id": "a-3380d601-deca-4f81-ab1e-4643dc9b1a50",
+   "name": "Wooden Book Stand",
+   "type": "Decor",
+   "description": "Carved walnut folding stand (rehal), 24 cm wide, with a star lattice and a closed green book.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1971838,
+   "sha256": "617c9e77c82351033871b07999afdf452cbab22367278b786a96d2a479962fe0",
+   "updated": "2026-12-30",
+   "pack": "items/a-3380d601-deca-4f81-ab1e-4643dc9b1a50/1/pack.interior3dpack",
+   "thumb": "items/a-3380d601-deca-4f81-ab1e-4643dc9b1a50/1/thumb.jpg"
   }
  ]
 }
