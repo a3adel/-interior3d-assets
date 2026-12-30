@@ -1729,6 +1729,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-95c0b441-cf66-475a-8f27-d1fa598f1a48/1/pack.interior3dpack",
    "thumb": "items/a-95c0b441-cf66-475a-8f27-d1fa598f1a48/1/thumb.jpg"
+  },
+  {
+   "id": "a-8e68c4cf-3e94-4f04-baab-d5ab03141140",
+   "name": "Cloud Pendant",
+   "type": "Lighting",
+   "description": "Glowing white cloud, 61 cm wide, with three hanging stars and a soft light, for a child’s room. Set for a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 294643,
+   "sha256": "80113dc21eb5150586a0098ff5959e5517b0cf7ef5675c09a12675da4fdb129d",
+   "updated": "2026-12-30",
+   "pack": "items/a-8e68c4cf-3e94-4f04-baab-d5ab03141140/1/pack.interior3dpack",
+   "thumb": "items/a-8e68c4cf-3e94-4f04-baab-d5ab03141140/1/thumb.jpg"
   }
  ]
 }
