@@ -1989,6 +1989,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-4b69da70-c688-486a-80f8-ee975cfd11fd/1/pack.interior3dpack",
    "thumb": "items/a-4b69da70-c688-486a-80f8-ee975cfd11fd/1/thumb.jpg"
+  },
+  {
+   "id": "a-7acdc2a9-a4bc-42c8-9fce-73d620495bc9",
+   "name": "Industrial Pendant Row",
+   "type": "Lighting",
+   "description": "Five black metal dome lamps on a 200 cm bar, with a warm light. Set for a 2.8 m ceiling, 180 cm above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 324555,
+   "sha256": "daeca83e5fbb3737707637b50fcc10a1ff1f5ea957566acac15843bb2b745ae8",
+   "updated": "2026-12-30",
+   "pack": "items/a-7acdc2a9-a4bc-42c8-9fce-73d620495bc9/1/pack.interior3dpack",
+   "thumb": "items/a-7acdc2a9-a4bc-42c8-9fce-73d620495bc9/1/thumb.jpg"
   }
  ]
 }
