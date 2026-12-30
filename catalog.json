@@ -1339,6 +1339,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-1e286c33-d094-4b82-8b46-44cff938bd07/1/pack.interior3dpack",
    "thumb": "items/a-1e286c33-d094-4b82-8b46-44cff938bd07/1/thumb.jpg"
+  },
+  {
+   "id": "a-b4aaac65-5eb3-4ec7-8230-58555839b89b",
+   "name": "Chaise Longue",
+   "type": "Seating",
+   "description": "One-armed chaise in old rose velvet, about 175 cm long, with a scrolled end on the left, a buttoned back and brass details.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4401409,
+   "sha256": "f00b39f0c9da7ea507735044027f2bd638efa7f872c8819475ed04e9a30d725c",
+   "updated": "2026-12-30",
+   "pack": "items/a-b4aaac65-5eb3-4ec7-8230-58555839b89b/1/pack.interior3dpack",
+   "thumb": "items/a-b4aaac65-5eb3-4ec7-8230-58555839b89b/1/thumb.jpg"
   }
  ]
 }
