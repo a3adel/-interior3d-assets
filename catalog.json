@@ -1651,6 +1651,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-427c867c-8ea3-4300-971e-42c76d1f003a/1/pack.interior3dpack",
    "thumb": "items/a-427c867c-8ea3-4300-971e-42c76d1f003a/1/thumb.jpg"
+  },
+  {
+   "id": "a-f050492f-48f4-494d-b8cf-4b090125b429",
+   "name": "Dressing Room Island",
+   "type": "Storage",
+   "description": "Walnut island, 140 × 80 cm and 92 cm high, with a glass top over watches, jewellery and glasses, and nine drawers on each side.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4746175,
+   "sha256": "89440e3a41af50e0282d4b67408ffbf32784844e7ca3d4b69d343856ad8a7c48",
+   "updated": "2026-12-30",
+   "pack": "items/a-f050492f-48f4-494d-b8cf-4b090125b429/1/pack.interior3dpack",
+   "thumb": "items/a-f050492f-48f4-494d-b8cf-4b090125b429/1/thumb.jpg"
   }
  ]
 }
