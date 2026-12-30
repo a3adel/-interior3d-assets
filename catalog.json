@@ -819,6 +819,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-117c7c73-6aa9-4877-9aae-5fe0faed8ef0/1/pack.interior3dpack",
    "thumb": "items/a-117c7c73-6aa9-4877-9aae-5fe0faed8ef0/1/thumb.jpg"
+  },
+  {
+   "id": "a-6263fd0b-bab1-4ab8-87c2-e7143c684bae",
+   "name": "Reception Desk",
+   "type": "Tables",
+   "description": "Curved reception desk, 240 cm wide, with a fluted oak front, a marble counter 111 cm high, a light strip and a work top behind.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2101527,
+   "sha256": "92fa9b1713a80fa5d699fe4a0461b76f302106ded3889d06c003e484964d0923",
+   "updated": "2026-12-30",
+   "pack": "items/a-6263fd0b-bab1-4ab8-87c2-e7143c684bae/1/pack.interior3dpack",
+   "thumb": "items/a-6263fd0b-bab1-4ab8-87c2-e7143c684bae/1/thumb.jpg"
   }
  ]
 }
