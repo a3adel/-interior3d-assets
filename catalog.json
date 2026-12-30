@@ -1222,6 +1222,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-2ee6a03f-1bd9-4b89-9a9a-88f3501cebef/1/pack.interior3dpack",
    "thumb": "items/a-2ee6a03f-1bd9-4b89-9a9a-88f3501cebef/1/thumb.jpg"
+  },
+  {
+   "id": "a-f7f8c6bf-96fd-4d56-8b60-6493e2c3f314",
+   "name": "Upright Piano with Stool",
+   "type": "Other",
+   "description": "Black lacquered upright piano, 150 cm wide, with all 88 keys, brass pedals and a leather stool. The stool moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3169251,
+   "sha256": "18fed45afd7b1adf3b76e5f352b29350365b6a6aae5a81cb3fce8edd254bb493",
+   "updated": "2026-12-30",
+   "pack": "items/a-f7f8c6bf-96fd-4d56-8b60-6493e2c3f314/1/pack.interior3dpack",
+   "thumb": "items/a-f7f8c6bf-96fd-4d56-8b60-6493e2c3f314/1/thumb.jpg"
   }
  ]
 }
