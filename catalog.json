@@ -130,6 +130,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-12e313a7-8419-4eea-869d-e4a2f0069f71/1/pack.interior3dpack",
    "thumb": "items/a-12e313a7-8419-4eea-869d-e4a2f0069f71/1/thumb.jpg"
+  },
+  {
+   "id": "a-43fed429-aa85-43eb-afc3-7e9bb606055e",
+   "name": "Oak and Steel Bookcase",
+   "type": "Storage",
+   "description": "Open bookcase, 110 × 200 cm, six oak shelves in a black steel frame, with books, a vase and boxes.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4514398,
+   "sha256": "5d55938e55d82ee3d67e1e2f131c14943111f3700d5600f65a6d5ff35c96561f",
+   "updated": "2026-12-30",
+   "pack": "items/a-43fed429-aa85-43eb-afc3-7e9bb606055e/1/pack.interior3dpack",
+   "thumb": "items/a-43fed429-aa85-43eb-afc3-7e9bb606055e/1/thumb.jpg"
   }
  ]
 }
