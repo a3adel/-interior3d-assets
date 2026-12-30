@@ -1768,6 +1768,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f709aecd-2855-4d51-b6e1-ef71b4ce2f94/1/pack.interior3dpack",
    "thumb": "items/a-f709aecd-2855-4d51-b6e1-ef71b4ce2f94/1/thumb.jpg"
+  },
+  {
+   "id": "a-2304f857-3810-4d41-b7af-8604f16b7935",
+   "name": "Tall Bathroom Cabinet",
+   "type": "Bathroom",
+   "description": "Narrow wall-hung cabinet, 38 × 32 cm and 160 cm high, with two doors and open shelves with towels and bottles. Placed 35 cm above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2607365,
+   "sha256": "3d9467bdbe98abbc63355b8b306a3e4c38278409d4823ea2a4de3143367ef181",
+   "updated": "2026-12-30",
+   "pack": "items/a-2304f857-3810-4d41-b7af-8604f16b7935/1/pack.interior3dpack",
+   "thumb": "items/a-2304f857-3810-4d41-b7af-8604f16b7935/1/thumb.jpg"
   }
  ]
 }
