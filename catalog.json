@@ -1404,6 +1404,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6bb21ec2-f230-487d-8a87-1105625c0168/1/pack.interior3dpack",
    "thumb": "items/a-6bb21ec2-f230-487d-8a87-1105625c0168/1/thumb.jpg"
+  },
+  {
+   "id": "a-2c5293e1-7355-4aed-9ba6-04be70feaaad",
+   "name": "Dining Buffet with Mirror",
+   "type": "Storage",
+   "description": "Cream buffet, 180 × 48 cm, with gold lines, a marble top, four doors and four drawers, and a framed wall mirror above.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1850736,
+   "sha256": "bedd534b0958b800a6fb13bd093cd51a089acaba980e3f5f073a857fc2020a90",
+   "updated": "2026-12-30",
+   "pack": "items/a-2c5293e1-7355-4aed-9ba6-04be70feaaad/1/pack.interior3dpack",
+   "thumb": "items/a-2c5293e1-7355-4aed-9ba6-04be70feaaad/1/thumb.jpg"
   }
  ]
 }
