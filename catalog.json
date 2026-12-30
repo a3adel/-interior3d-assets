@@ -1508,6 +1508,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-3380d601-deca-4f81-ab1e-4643dc9b1a50/1/pack.interior3dpack",
    "thumb": "items/a-3380d601-deca-4f81-ab1e-4643dc9b1a50/1/thumb.jpg"
+  },
+  {
+   "id": "a-848b927b-e835-4e64-a314-d6e3bfc3ac44",
+   "name": "Mihrab Wall Niche",
+   "type": "Decor",
+   "description": "Pointed stone niche, 120 × 220 cm and 45 cm deep, with coloured marble strips, star tiles and two slim columns. For a prayer room.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1261334,
+   "sha256": "afc0563db68ff9ac7b083dd3f2543baa2836c0370a59357e364158d0c68bea02",
+   "updated": "2026-12-30",
+   "pack": "items/a-848b927b-e835-4e64-a314-d6e3bfc3ac44/1/pack.interior3dpack",
+   "thumb": "items/a-848b927b-e835-4e64-a314-d6e3bfc3ac44/1/thumb.jpg"
   }
  ]
 }
