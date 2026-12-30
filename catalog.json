@@ -468,6 +468,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-832d300c-99b3-40ea-9439-d6658d17bc76/1/pack.interior3dpack",
    "thumb": "items/a-832d300c-99b3-40ea-9439-d6658d17bc76/1/thumb.jpg"
+  },
+  {
+   "id": "a-07ed860f-e06c-4905-a95d-84017c8637cd",
+   "name": "Tripod Floor Lamp",
+   "type": "Lighting",
+   "description": "Walnut tripod lamp, 143 cm high, with a linen shade and a warm light.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3687582,
+   "sha256": "6b8046792b7a3da203e92b2d9f9ddb7a16406ddd34432f260ab39752a7be2fa1",
+   "updated": "2026-12-30",
+   "pack": "items/a-07ed860f-e06c-4905-a95d-84017c8637cd/1/pack.interior3dpack",
+   "thumb": "items/a-07ed860f-e06c-4905-a95d-84017c8637cd/1/thumb.jpg"
   }
  ]
 }
