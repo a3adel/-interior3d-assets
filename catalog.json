@@ -234,6 +234,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-28660ec2-65e5-4e55-9750-a9da62bf7e46/1/pack.interior3dpack",
    "thumb": "items/a-28660ec2-65e5-4e55-9750-a9da62bf7e46/1/thumb.jpg"
+  },
+  {
+   "id": "a-dec27736-1325-42e4-9366-5f5b564947b9",
+   "name": "Towel Ladder",
+   "type": "Bathroom",
+   "description": "Leaning wooden ladder, 175 cm high, with two towels. Fits in half a metre of wall.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2457877,
+   "sha256": "bd95d40a60a644d30a351ddfc4f49a1330376ba8e3a02fa24a0b33c37eb34922",
+   "updated": "2026-12-30",
+   "pack": "items/a-dec27736-1325-42e4-9366-5f5b564947b9/1/pack.interior3dpack",
+   "thumb": "items/a-dec27736-1325-42e4-9366-5f5b564947b9/1/thumb.jpg"
   }
  ]
 }
