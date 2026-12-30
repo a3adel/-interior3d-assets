@@ -520,6 +520,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-39d94a73-57b9-4789-835e-d9f78df6ade6/1/pack.interior3dpack",
    "thumb": "items/a-39d94a73-57b9-4789-835e-d9f78df6ade6/1/thumb.jpg"
+  },
+  {
+   "id": "a-4c75fb60-f7df-4d6c-8613-d37a14ec4a0c",
+   "name": "Three Bar Stools Set",
+   "type": "Seating",
+   "description": "Three backless stools in a row, with dished oak seats, black steel legs and a foot ring. Seat height 75 cm, for counters about 105 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1887269,
+   "sha256": "cb0eef20875b1770b75fbe9f946e7ba9700a9dce6f7bb1463dbc5063e11a0504",
+   "updated": "2026-12-30",
+   "pack": "items/a-4c75fb60-f7df-4d6c-8613-d37a14ec4a0c/1/pack.interior3dpack",
+   "thumb": "items/a-4c75fb60-f7df-4d6c-8613-d37a14ec4a0c/1/thumb.jpg"
   }
  ]
 }
