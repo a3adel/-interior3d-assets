@@ -117,6 +117,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-b3394290-5614-48ff-8988-afc370cda1b4/1/pack.interior3dpack",
    "thumb": "items/a-b3394290-5614-48ff-8988-afc370cda1b4/1/thumb.jpg"
+  },
+  {
+   "id": "a-12e313a7-8419-4eea-869d-e4a2f0069f71",
+   "name": "King Bed with Channel Headboard",
+   "type": "Beds",
+   "description": "Upholstered king bed for a 180 × 200 cm mattress, with a tall channel headboard, duvet, throw and pillows.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 6525271,
+   "sha256": "440a46aeaeeca683114251d161429bbcf511567169942aa4c795961d98e6eb93",
+   "updated": "2026-12-30",
+   "pack": "items/a-12e313a7-8419-4eea-869d-e4a2f0069f71/1/pack.interior3dpack",
+   "thumb": "items/a-12e313a7-8419-4eea-869d-e4a2f0069f71/1/thumb.jpg"
   }
  ]
 }
