@@ -1924,6 +1924,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-14d26010-3a5c-4dc7-aa6c-708910554043/1/pack.interior3dpack",
    "thumb": "items/a-14d26010-3a5c-4dc7-aa6c-708910554043/1/thumb.jpg"
+  },
+  {
+   "id": "a-a6105638-deb0-4510-922c-25b37a73f7f8",
+   "name": "Steel Prep Table with Shelf",
+   "type": "Kitchen",
+   "description": "Restaurant table in brushed steel, 160 × 70 cm and 90 cm high, with a shelf above and one below, pans, plates, spices and a chopping board.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2562758,
+   "sha256": "84809f19b637d47c4acb972e903a341eb2ea42ab568a614843e58f4febdf73ba",
+   "updated": "2026-12-30",
+   "pack": "items/a-a6105638-deb0-4510-922c-25b37a73f7f8/1/pack.interior3dpack",
+   "thumb": "items/a-a6105638-deb0-4510-922c-25b37a73f7f8/1/thumb.jpg"
   }
  ]
 }
