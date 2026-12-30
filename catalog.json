@@ -1937,6 +1937,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-a6105638-deb0-4510-922c-25b37a73f7f8/1/pack.interior3dpack",
    "thumb": "items/a-a6105638-deb0-4510-922c-25b37a73f7f8/1/thumb.jpg"
+  },
+  {
+   "id": "a-e585c919-1a39-45bd-bd84-a1c70cf07e59",
+   "name": "Brick Pizza Oven",
+   "type": "Kitchen",
+   "description": "Domed wood-fired oven on a brick base, 136 × 136 cm, with a burning fire, a pizza at its mouth, a chimney and a log store.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2478265,
+   "sha256": "499fa11c668fe2e84158b9020876f80f71fc75619f7cd573fc2d529ae3ca8cf5",
+   "updated": "2026-12-30",
+   "pack": "items/a-e585c919-1a39-45bd-bd84-a1c70cf07e59/1/pack.interior3dpack",
+   "thumb": "items/a-e585c919-1a39-45bd-bd84-a1c70cf07e59/1/thumb.jpg"
   }
  ]
 }
