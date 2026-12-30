@@ -1365,6 +1365,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-bd15a154-01f4-4c54-a3ec-8f8a5af48b6b/1/pack.interior3dpack",
    "thumb": "items/a-bd15a154-01f4-4c54-a3ec-8f8a5af48b6b/1/thumb.jpg"
+  },
+  {
+   "id": "a-884a19e6-e8ee-44da-97b3-b16554ae5f44",
+   "name": "Mother-of-Pearl Inlay Side Table",
+   "type": "Tables",
+   "description": "Eight-sided walnut table, 45 cm across and 52 cm high, with pointed arches and star inlay in mother-of-pearl.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2848067,
+   "sha256": "cbcf8997c869755c95ffc757af8b730aa2e881c88d4d746602b3b116ea4ef4a2",
+   "updated": "2026-12-30",
+   "pack": "items/a-884a19e6-e8ee-44da-97b3-b16554ae5f44/1/pack.interior3dpack",
+   "thumb": "items/a-884a19e6-e8ee-44da-97b3-b16554ae5f44/1/thumb.jpg"
   }
  ]
 }
