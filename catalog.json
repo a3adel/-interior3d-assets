@@ -1781,6 +1781,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-2304f857-3810-4d41-b7af-8604f16b7935/1/pack.interior3dpack",
    "thumb": "items/a-2304f857-3810-4d41-b7af-8604f16b7935/1/thumb.jpg"
+  },
+  {
+   "id": "a-ac9ec933-4028-4e3d-a56a-6401a74d7383",
+   "name": "Climbing Wall and Ladder",
+   "type": "Other",
+   "description": "Wooden wall bars and a painted climbing panel with 17 holds, 192 cm wide and 220 cm high, with a soft mat in front.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2034899,
+   "sha256": "f4e2941160a062d537ebe3f984fc0dbbe8eff432a2b265916bce7ecd7d4ebeae",
+   "updated": "2026-12-30",
+   "pack": "items/a-ac9ec933-4028-4e3d-a56a-6401a74d7383/1/pack.interior3dpack",
+   "thumb": "items/a-ac9ec933-4028-4e3d-a56a-6401a74d7383/1/thumb.jpg"
   }
  ]
 }
