@@ -780,6 +780,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-dcda7ed5-e9bc-4746-b947-a2df07fa5743/1/pack.interior3dpack",
    "thumb": "items/a-dcda7ed5-e9bc-4746-b947-a2df07fa5743/1/thumb.jpg"
+  },
+  {
+   "id": "a-829f3884-4b41-4f94-b4e5-1fba3b122ab3",
+   "name": "Executive Desk",
+   "type": "Tables",
+   "description": "L-shaped walnut desk, 200 × 185 cm, with a slatted front, a leather writing pad, brass details and nine drawers.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4191011,
+   "sha256": "2bb97dcf46325aad4851631a6de3804f3ad2948838c1cf15aef36e82b30c539b",
+   "updated": "2026-12-30",
+   "pack": "items/a-829f3884-4b41-4f94-b4e5-1fba3b122ab3/1/pack.interior3dpack",
+   "thumb": "items/a-829f3884-4b41-4f94-b4e5-1fba3b122ab3/1/thumb.jpg"
   }
  ]
 }
