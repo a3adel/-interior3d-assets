@@ -1131,6 +1131,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7f228513-b550-462d-9e88-50ac35e20de5/1/pack.interior3dpack",
    "thumb": "items/a-7f228513-b550-462d-9e88-50ac35e20de5/1/thumb.jpg"
+  },
+  {
+   "id": "a-2d8c320b-d447-448e-a30f-a5db6e2e9b17",
+   "name": "Vertical Garden Panel",
+   "type": "Outdoor",
+   "description": "Living green wall, 100 × 200 cm, with drifts of five kinds of plants in a slim black frame. Put panels side by side for a longer wall.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1203605,
+   "sha256": "1f3969bd529b796aff933c4cb2c064d33d296569d49ddd719d84fd3ab48c9e7b",
+   "updated": "2026-12-30",
+   "pack": "items/a-2d8c320b-d447-448e-a30f-a5db6e2e9b17/1/pack.interior3dpack",
+   "thumb": "items/a-2d8c320b-d447-448e-a30f-a5db6e2e9b17/1/thumb.jpg"
   }
  ]
 }
