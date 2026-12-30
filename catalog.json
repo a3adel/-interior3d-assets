@@ -13,6 +13,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-40418049-0455-4dbd-a311-2a120d595871/1/pack.interior3dpack",
    "thumb": "items/a-40418049-0455-4dbd-a311-2a120d595871/1/thumb.jpg"
+  },
+  {
+   "id": "a-e9ade5bf-0bc3-4093-8450-8263c49377e3",
+   "name": "TEST large 18 MB",
+   "type": "Seating",
+   "description": "Test asset, please approve. It will be removed after the test.",
+   "author": "Interior 3D test",
+   "version": 1,
+   "size": 19000795,
+   "sha256": "a77760d087bf197180d284d83606593c5d3af687070ec24ef208cd057b0bdd02",
+   "updated": "2026-12-30",
+   "pack": "items/a-e9ade5bf-0bc3-4093-8450-8263c49377e3/1/pack.interior3dpack",
+   "thumb": "items/a-e9ade5bf-0bc3-4093-8450-8263c49377e3/1/thumb.jpg"
   }
  ]
 }
