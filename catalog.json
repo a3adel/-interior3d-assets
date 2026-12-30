@@ -1443,6 +1443,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-02efcb67-c820-4774-8d8b-45129b05d68e/1/pack.interior3dpack",
    "thumb": "items/a-02efcb67-c820-4774-8d8b-45129b05d68e/1/thumb.jpg"
+  },
+  {
+   "id": "a-d46a038a-7a10-4e68-bc34-d4319f2e371a",
+   "name": "Crystal Rain Chandelier",
+   "type": "Lighting",
+   "description": "Round chrome ceiling plate, 80 cm across, with six rings of falling crystal and a warm light. Hangs about 90 cm from a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3638233,
+   "sha256": "2fdcc70252b12c80e2a9e005ea32979b0e54753b0b12b243d0718c352d6da767",
+   "updated": "2026-12-30",
+   "pack": "items/a-d46a038a-7a10-4e68-bc34-d4319f2e371a/1/pack.interior3dpack",
+   "thumb": "items/a-d46a038a-7a10-4e68-bc34-d4319f2e371a/1/thumb.jpg"
   }
  ]
 }
