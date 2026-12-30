@@ -1612,6 +1612,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f57b718b-a112-43c4-ade5-aa0e4372eba6/1/pack.interior3dpack",
    "thumb": "items/a-f57b718b-a112-43c4-ade5-aa0e4372eba6/1/thumb.jpg"
+  },
+  {
+   "id": "a-1ee5067d-2770-45d3-b0d7-599ea1f0eaac",
+   "name": "Nursing Glider with Footstool",
+   "type": "Seating",
+   "description": "Soft ivory boucle armchair and footstool on oak bases, with a knitted throw, for a baby’s room. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5170712,
+   "sha256": "f916d63812ba3a446beab33f8814b2c6da29a843bb2df6b4acec76256d38442b",
+   "updated": "2026-12-30",
+   "pack": "items/a-1ee5067d-2770-45d3-b0d7-599ea1f0eaac/1/pack.interior3dpack",
+   "thumb": "items/a-1ee5067d-2770-45d3-b0d7-599ea1f0eaac/1/thumb.jpg"
   }
  ]
 }
