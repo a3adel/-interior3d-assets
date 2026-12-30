@@ -2301,6 +2301,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-e992a0fb-b800-4cfe-a6e7-44bf494c38b8/1/pack.interior3dpack",
    "thumb": "items/a-e992a0fb-b800-4cfe-a6e7-44bf494c38b8/1/thumb.jpg"
+  },
+  {
+   "id": "a-dac9fcaa-a91c-4f4f-9733-93932a725b55",
+   "name": "Massage Table",
+   "type": "Other",
+   "description": "Spa table in oak and cream leather, 74 cm wide and 74 cm high, with a face rest, a sheet, towels and oils, and a rolling stool.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 9040494,
+   "sha256": "62710cdfcef69f9c277cc49cdf39846c45cb3aa0725d58ed3031652ae26f976d",
+   "updated": "2026-12-30",
+   "pack": "items/a-dac9fcaa-a91c-4f4f-9733-93932a725b55/1/pack.interior3dpack",
+   "thumb": "items/a-dac9fcaa-a91c-4f4f-9733-93932a725b55/1/thumb.jpg"
   }
  ]
 }
