@@ -1950,6 +1950,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-e585c919-1a39-45bd-bd84-a1c70cf07e59/1/pack.interior3dpack",
    "thumb": "items/a-e585c919-1a39-45bd-bd84-a1c70cf07e59/1/thumb.jpg"
+  },
+  {
+   "id": "a-db5be9b4-9b18-4682-ac8a-b81099f05dd3",
+   "name": "Clothing Rail with Clothes",
+   "type": "Storage",
+   "description": "Brass rail, 150 cm wide and 160 cm high, with shirts, dresses and coats, and an oak shelf with shoes.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 8821825,
+   "sha256": "98e24831fb87eeaf32ef4be211ea43c5b50c05529f457ccd6f478acf703b9daa",
+   "updated": "2026-12-30",
+   "pack": "items/a-db5be9b4-9b18-4682-ac8a-b81099f05dd3/1/pack.interior3dpack",
+   "thumb": "items/a-db5be9b4-9b18-4682-ac8a-b81099f05dd3/1/thumb.jpg"
   }
  ]
 }
