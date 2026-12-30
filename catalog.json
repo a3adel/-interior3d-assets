@@ -1820,6 +1820,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-40a0e758-226f-4760-bde1-e3afe53d33a6/1/pack.interior3dpack",
    "thumb": "items/a-40a0e758-226f-4760-bde1-e3afe53d33a6/1/thumb.jpg"
+  },
+  {
+   "id": "a-a8feecdd-9363-4d63-929f-6f23cc48d147",
+   "name": "Wall Banquette",
+   "type": "Seating",
+   "description": "Channelled green leather bench with a walnut base, 240 × 62 cm and 96 cm high. The ends are flat, so several stand side by side along a wall.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4233542,
+   "sha256": "5ef3250a4d4dfd1ce22dbe367a9fe4a7e16bb7d16c79be7dca848c01b327a3a3",
+   "updated": "2026-12-30",
+   "pack": "items/a-a8feecdd-9363-4d63-929f-6f23cc48d147/1/pack.interior3dpack",
+   "thumb": "items/a-a8feecdd-9363-4d63-929f-6f23cc48d147/1/thumb.jpg"
   }
  ]
 }
