@@ -1170,6 +1170,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-e6636199-18a8-47db-9e4b-07d4c5004ae2/1/pack.interior3dpack",
    "thumb": "items/a-e6636199-18a8-47db-9e4b-07d4c5004ae2/1/thumb.jpg"
+  },
+  {
+   "id": "a-d3779907-dd64-4cff-879b-e5c15c05dc47",
+   "name": "Snake Plant in Stand",
+   "type": "Decor",
+   "description": "Snake plant with yellow-edged leaves in a white pot on a walnut stand, about 120 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1618305,
+   "sha256": "c6a57af43b4016688f4e8eae753dd783ab0c1d8da1facfa648b4603a61a156d8",
+   "updated": "2026-12-30",
+   "pack": "items/a-d3779907-dd64-4cff-879b-e5c15c05dc47/1/pack.interior3dpack",
+   "thumb": "items/a-d3779907-dd64-4cff-879b-e5c15c05dc47/1/thumb.jpg"
   }
  ]
 }
