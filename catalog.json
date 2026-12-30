@@ -65,6 +65,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-c540f45e-13c2-4318-8b18-bd6bc04fbbb2/1/pack.interior3dpack",
    "thumb": "items/a-c540f45e-13c2-4318-8b18-bd6bc04fbbb2/1/thumb.jpg"
+  },
+  {
+   "id": "a-e3f2b251-ddc8-48e7-8500-c8f268e584a2",
+   "name": "Round Marble Tulip Table",
+   "type": "Tables",
+   "description": "Round table, 120 cm across, with a marble top on a single white foot. Seats four.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 240346,
+   "sha256": "38d6a387767973f1c9916bd5872e00f3247bd4f8857fb531258269947e820164",
+   "updated": "2026-12-30",
+   "pack": "items/a-e3f2b251-ddc8-48e7-8500-c8f268e584a2/1/pack.interior3dpack",
+   "thumb": "items/a-e3f2b251-ddc8-48e7-8500-c8f268e584a2/1/thumb.jpg"
   }
  ]
 }
