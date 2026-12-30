@@ -1963,6 +1963,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-db5be9b4-9b18-4682-ac8a-b81099f05dd3/1/pack.interior3dpack",
    "thumb": "items/a-db5be9b4-9b18-4682-ac8a-b81099f05dd3/1/thumb.jpg"
+  },
+  {
+   "id": "a-d416b4b0-db1e-47e0-a244-eb13d99ce90a",
+   "name": "Shop Shelving Unit",
+   "type": "Storage",
+   "description": "Oak and black steel display shelves, 120 cm wide and 150 cm high, with products on both sides, to stand in the middle of a shop.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3588546,
+   "sha256": "6ff08702521e56535fa89fae3202b0db12e72bd96acd3622822fce959111bfab",
+   "updated": "2026-12-30",
+   "pack": "items/a-d416b4b0-db1e-47e0-a244-eb13d99ce90a/1/pack.interior3dpack",
+   "thumb": "items/a-d416b4b0-db1e-47e0-a244-eb13d99ce90a/1/thumb.jpg"
   }
  ]
 }
