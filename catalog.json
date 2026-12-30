@@ -195,6 +195,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-653fceb9-8e9a-439e-987c-4b3a77bf2eb0/1/pack.interior3dpack",
    "thumb": "items/a-653fceb9-8e9a-439e-987c-4b3a77bf2eb0/1/thumb.jpg"
+  },
+  {
+   "id": "a-c4c9b0ea-ac43-446c-afce-d9464c0d7975",
+   "name": "Arched Floor Mirror",
+   "type": "Decor",
+   "description": "Full-length arched mirror, 80 × 180 cm, with a thin black frame on its own stand.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 54835,
+   "sha256": "03489eb0ccb2b5e501f950aff3810cbb6feb254afd7af3238d63c46219334c07",
+   "updated": "2026-12-30",
+   "pack": "items/a-c4c9b0ea-ac43-446c-afce-d9464c0d7975/1/pack.interior3dpack",
+   "thumb": "items/a-c4c9b0ea-ac43-446c-afce-d9464c0d7975/1/thumb.jpg"
   }
  ]
 }
