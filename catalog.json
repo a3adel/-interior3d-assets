@@ -1547,6 +1547,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7340307e-c5ea-435b-b6a7-67c3b19fbc0b/1/pack.interior3dpack",
    "thumb": "items/a-7340307e-c5ea-435b-b6a7-67c3b19fbc0b/1/thumb.jpg"
+  },
+  {
+   "id": "a-8c5f85a1-34a1-4711-8171-f2bd490f9e71",
+   "name": "Four-Poster Canopy Bed",
+   "type": "Beds",
+   "description": "Oak four-poster for a 180 × 200 cm mattress, 215 cm high, with ivory curtains tied back at the corners and linen bedding.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 6353720,
+   "sha256": "7e4677d2fc34b0b734d352972368b4cbd233403724325453c7ef4aab00677b7e",
+   "updated": "2026-12-30",
+   "pack": "items/a-8c5f85a1-34a1-4711-8171-f2bd490f9e71/1/pack.interior3dpack",
+   "thumb": "items/a-8c5f85a1-34a1-4711-8171-f2bd490f9e71/1/thumb.jpg"
   }
  ]
 }
