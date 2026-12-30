@@ -338,6 +338,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-5317c2ac-92ec-4019-9d52-d3ba172b1915/1/pack.interior3dpack",
    "thumb": "items/a-5317c2ac-92ec-4019-9d52-d3ba172b1915/1/thumb.jpg"
+  },
+  {
+   "id": "a-b26f5d41-a594-443e-8493-afff268a7b8e",
+   "name": "Glass and Brass Coffee Table",
+   "type": "Tables",
+   "description": "Coffee table, 120 × 60 cm: a slim brass frame, a clear glass top and a marble shelf below.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 215700,
+   "sha256": "03c620a07d393bbf6db15a2c9186c4e8005931e340f1c5a0c63b82068a59dba0",
+   "updated": "2026-12-30",
+   "pack": "items/a-b26f5d41-a594-443e-8493-afff268a7b8e/1/pack.interior3dpack",
+   "thumb": "items/a-b26f5d41-a594-443e-8493-afff268a7b8e/1/thumb.jpg"
   }
  ]
 }
