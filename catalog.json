@@ -1001,6 +1001,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-3089ef8d-17b9-4884-995f-2fc9413b40e3/1/pack.interior3dpack",
    "thumb": "items/a-3089ef8d-17b9-4884-995f-2fc9413b40e3/1/thumb.jpg"
+  },
+  {
+   "id": "a-7ba4cd43-4b5c-4b14-b691-12103fec5288",
+   "name": "Arabesque Wall Panel",
+   "type": "Decor",
+   "description": "Carved cream stone panel, 100 × 100 cm, with eight-pointed stars and brass centres. Placed 1 m above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1247462,
+   "sha256": "cdd722e5d38631cab91b895bac246b78ace7b781ec900fce11a76ef3e6efe9d2",
+   "updated": "2026-12-30",
+   "pack": "items/a-7ba4cd43-4b5c-4b14-b691-12103fec5288/1/pack.interior3dpack",
+   "thumb": "items/a-7ba4cd43-4b5c-4b14-b691-12103fec5288/1/thumb.jpg"
   }
  ]
 }
