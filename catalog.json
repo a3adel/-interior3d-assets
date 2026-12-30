@@ -2236,6 +2236,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-b4b89377-5a30-44b0-87d2-b1bfd218ac37/1/pack.interior3dpack",
    "thumb": "items/a-b4b89377-5a30-44b0-87d2-b1bfd218ac37/1/thumb.jpg"
+  },
+  {
+   "id": "a-eb53b9d4-6352-4ab4-92c5-0ab323717c92",
+   "name": "Office Printer",
+   "type": "Other",
+   "description": "Floor-standing printer and copier, 60 × 69 cm and 117 cm high, with four paper drawers and a touch screen.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 351784,
+   "sha256": "31c7c7cf3dc16c55246655e15d27be73423f51de7e26747e39afd32c8a1c6eb6",
+   "updated": "2026-12-30",
+   "pack": "items/a-eb53b9d4-6352-4ab4-92c5-0ab323717c92/1/pack.interior3dpack",
+   "thumb": "items/a-eb53b9d4-6352-4ab4-92c5-0ab323717c92/1/thumb.jpg"
   }
  ]
 }
