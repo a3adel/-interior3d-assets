@@ -2041,6 +2041,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-fe4571c7-783e-4377-93ac-2af978448bf0/1/pack.interior3dpack",
    "thumb": "items/a-fe4571c7-783e-4377-93ac-2af978448bf0/1/thumb.jpg"
+  },
+  {
+   "id": "a-c298a044-c557-4f84-a9c0-9a0a0686d887",
+   "name": "Restaurant Host Stand",
+   "type": "Other",
+   "description": "Slatted walnut stand, 64 cm wide, with a sloping desk 110 cm high, a booking book, menus and a small lamp.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1797393,
+   "sha256": "b2ab99ebfbc86560bb288f7db197405b13c022333ff439d2abbbc636954791cf",
+   "updated": "2026-12-30",
+   "pack": "items/a-c298a044-c557-4f84-a9c0-9a0a0686d887/1/pack.interior3dpack",
+   "thumb": "items/a-c298a044-c557-4f84-a9c0-9a0a0686d887/1/thumb.jpg"
   }
  ]
 }
