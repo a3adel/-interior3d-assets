@@ -2184,6 +2184,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-dcbd4c68-79b1-4cef-859d-4a2438d40512/1/pack.interior3dpack",
    "thumb": "items/a-dcbd4c68-79b1-4cef-859d-4a2438d40512/1/thumb.jpg"
+  },
+  {
+   "id": "a-dde1d41e-2886-4052-bee6-f7a0aac32fe0",
+   "name": "Large Ring Office Light",
+   "type": "Lighting",
+   "description": "Suspended white LED ring, 120 cm across, with an even neutral light. Set for a 2.8 m ceiling, 195 cm above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 106934,
+   "sha256": "a1a2e8ebc8fbf2c6ef6e9816c8add66415e8c0a83fdb64bbf981b9e64ac1ef36",
+   "updated": "2026-12-30",
+   "pack": "items/a-dde1d41e-2886-4052-bee6-f7a0aac32fe0/1/pack.interior3dpack",
+   "thumb": "items/a-dde1d41e-2886-4052-bee6-f7a0aac32fe0/1/thumb.jpg"
   }
  ]
 }
