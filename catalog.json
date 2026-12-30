@@ -1118,6 +1118,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ed65daac-7cb6-490f-b667-eeecb13c5e70/1/pack.interior3dpack",
    "thumb": "items/a-ed65daac-7cb6-490f-b667-eeecb13c5e70/1/thumb.jpg"
+  },
+  {
+   "id": "a-7f228513-b550-462d-9e88-50ac35e20de5",
+   "name": "Wall Fountain",
+   "type": "Outdoor",
+   "description": "Arched limestone wall fountain, 100 cm wide and 160 cm high, with star tiles, three brass spouts and a filled basin.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 548992,
+   "sha256": "cd33696c64c8bec029bd1d25c473360a2b34203882210318c86b08df1f04ede3",
+   "updated": "2026-12-30",
+   "pack": "items/a-7f228513-b550-462d-9e88-50ac35e20de5/1/pack.interior3dpack",
+   "thumb": "items/a-7f228513-b550-462d-9e88-50ac35e20de5/1/thumb.jpg"
   }
  ]
 }
