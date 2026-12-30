@@ -1482,6 +1482,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6f7bf1b6-459d-4cdd-83fd-182f5c6af788/1/pack.interior3dpack",
    "thumb": "items/a-6f7bf1b6-459d-4cdd-83fd-182f5c6af788/1/thumb.jpg"
+  },
+  {
+   "id": "a-8f59306a-d2e8-4411-b12e-c144f03d8d5e",
+   "name": "Prayer Corner Set",
+   "type": "Decor",
+   "description": "Prayer mat, 70 × 112 cm, a low walnut shelf with books and beads, and a lamp. Each piece moves on its own, so the mat can face the qibla.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 11305846,
+   "sha256": "bc1773b12f4f249819d9e67c01a8fccec45e5fd8a60f525d3769b173744b0386",
+   "updated": "2026-12-30",
+   "pack": "items/a-8f59306a-d2e8-4411-b12e-c144f03d8d5e/1/pack.interior3dpack",
+   "thumb": "items/a-8f59306a-d2e8-4411-b12e-c144f03d8d5e/1/thumb.jpg"
   }
  ]
 }
