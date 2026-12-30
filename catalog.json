@@ -1833,6 +1833,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-a8feecdd-9363-4d63-929f-6f23cc48d147/1/pack.interior3dpack",
    "thumb": "items/a-a8feecdd-9363-4d63-929f-6f23cc48d147/1/thumb.jpg"
+  },
+  {
+   "id": "a-0f49aaad-1405-40e6-932b-c9eab8913c69",
+   "name": "Bentwood Café Chair",
+   "type": "Seating",
+   "description": "Curved dark beech chair with a cane seat, 41 cm wide and 92 cm high, for cafés and kitchens.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 627897,
+   "sha256": "d39432eb41f483781dfb1c07043e4484d5eb3f5e959c79aea2a99696d8bf8253",
+   "updated": "2026-12-30",
+   "pack": "items/a-0f49aaad-1405-40e6-932b-c9eab8913c69/1/pack.interior3dpack",
+   "thumb": "items/a-0f49aaad-1405-40e6-932b-c9eab8913c69/1/thumb.jpg"
   }
  ]
 }
