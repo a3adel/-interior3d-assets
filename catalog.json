@@ -1014,6 +1014,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7ba4cd43-4b5c-4b14-b691-12103fec5288/1/pack.interior3dpack",
    "thumb": "items/a-7ba4cd43-4b5c-4b14-b691-12103fec5288/1/thumb.jpg"
+  },
+  {
+   "id": "a-052ad960-644c-41d1-9f8e-598aaec4eb31",
+   "name": "Tabletop Computer Set",
+   "type": "Decor",
+   "description": "27-inch monitor on an oak riser, with a keyboard, mouse and desk mat. Placed at desk height, 75 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3444636,
+   "sha256": "bf372448726f5bab163e3ea820eb6893d59fb1bb3f1cb8befccadf65441610f7",
+   "updated": "2026-12-30",
+   "pack": "items/a-052ad960-644c-41d1-9f8e-598aaec4eb31/1/pack.interior3dpack",
+   "thumb": "items/a-052ad960-644c-41d1-9f8e-598aaec4eb31/1/thumb.jpg"
   }
  ]
 }
