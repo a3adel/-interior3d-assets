@@ -104,6 +104,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-10039fd2-80bf-4640-8ba6-28e397fc3020/1/pack.interior3dpack",
    "thumb": "items/a-10039fd2-80bf-4640-8ba6-28e397fc3020/1/thumb.jpg"
+  },
+  {
+   "id": "a-b3394290-5614-48ff-8988-afc370cda1b4",
+   "name": "Slatted Oak TV Unit",
+   "type": "Storage",
+   "description": "Low TV unit, 200 × 42 cm, with slatted oak doors and an open middle for a receiver or console.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2150174,
+   "sha256": "756446f64e2071ef31d2ea2dbf6a67c5843f4c74adf67cbe0e40a4f02c6e92b9",
+   "updated": "2026-12-30",
+   "pack": "items/a-b3394290-5614-48ff-8988-afc370cda1b4/1/pack.interior3dpack",
+   "thumb": "items/a-b3394290-5614-48ff-8988-afc370cda1b4/1/thumb.jpg"
   }
  ]
 }
