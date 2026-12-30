@@ -39,6 +39,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d9057f6f-9a20-42c0-a9be-2c816a11c989/1/pack.interior3dpack",
    "thumb": "items/a-d9057f6f-9a20-42c0-a9be-2c816a11c989/1/thumb.jpg"
+  },
+  {
+   "id": "a-0cb3592f-2053-4148-a68b-1004cfd848ab",
+   "name": "Velvet Channel Dining Chair",
+   "type": "Seating",
+   "description": "Dining chair with a wrap-around channel back in green velvet and slim black legs. Seat height 49 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2142713,
+   "sha256": "5be0ace8d9dc91cea1ef396f3cffd7c3dcea7cc2d08223830492c3fb85d74f61",
+   "updated": "2026-12-30",
+   "pack": "items/a-0cb3592f-2053-4148-a68b-1004cfd848ab/1/pack.interior3dpack",
+   "thumb": "items/a-0cb3592f-2053-4148-a68b-1004cfd848ab/1/thumb.jpg"
   }
  ]
 }
