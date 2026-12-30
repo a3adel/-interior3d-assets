@@ -2132,6 +2132,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-3096f211-82ce-43aa-a66e-d92f45bc20d0/1/pack.interior3dpack",
    "thumb": "items/a-3096f211-82ce-43aa-a66e-d92f45bc20d0/1/thumb.jpg"
+  },
+  {
+   "id": "a-55dfb0d5-d1e4-42e6-81f0-428551ab2eb5",
+   "name": "Manicure Table",
+   "type": "Tables",
+   "description": "Salon table with a marble top, 110 × 48 cm, with an arched light, nail polishes, a nail lamp and drawers, a client chair and a stool. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 8837789,
+   "sha256": "c791b320bf7fcb6364e019c721765b73f9dbfba9ba6e077c7226558327af8b1d",
+   "updated": "2026-12-30",
+   "pack": "items/a-55dfb0d5-d1e4-42e6-81f0-428551ab2eb5/1/pack.interior3dpack",
+   "thumb": "items/a-55dfb0d5-d1e4-42e6-81f0-428551ab2eb5/1/thumb.jpg"
   }
  ]
 }
