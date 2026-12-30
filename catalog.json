@@ -2080,6 +2080,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-0c2b893f-f924-4192-b979-61165d4f6a7f/1/pack.interior3dpack",
    "thumb": "items/a-0c2b893f-f924-4192-b979-61165d4f6a7f/1/thumb.jpg"
+  },
+  {
+   "id": "a-7b4d18e4-c6c2-4fad-89f7-d939be55f468",
+   "name": "Leather Conference Chair",
+   "type": "Seating",
+   "description": "High-back swivel chair in ribbed black leather with chrome rails, arms and five castors, 114 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3044473,
+   "sha256": "65c2b019ed9fdb3bcefbaef77d0684b60b4a4679248ab63010baa14261a98c27",
+   "updated": "2026-12-30",
+   "pack": "items/a-7b4d18e4-c6c2-4fad-89f7-d939be55f468/1/pack.interior3dpack",
+   "thumb": "items/a-7b4d18e4-c6c2-4fad-89f7-d939be55f468/1/thumb.jpg"
   }
  ]
 }
