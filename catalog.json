@@ -2275,6 +2275,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-7d03f5a3-e08c-453d-8307-2fcb4ffdc812/1/pack.interior3dpack",
    "thumb": "items/a-7d03f5a3-e08c-453d-8307-2fcb4ffdc812/1/thumb.jpg"
+  },
+  {
+   "id": "a-6491d239-d304-4557-81ee-2c902688d294",
+   "name": "Hairdresser Station",
+   "type": "Other",
+   "description": "Walnut wall panel, 95 × 210 cm, with a lit mirror, a marble shelf, drawers and tools, and a leather salon chair. The chair moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4005980,
+   "sha256": "4a3ff7ce6bf43c455dd3305e8a11524480ff3b759092fbcd6d16a5f1efdd1f41",
+   "updated": "2026-12-30",
+   "pack": "items/a-6491d239-d304-4557-81ee-2c902688d294/1/pack.interior3dpack",
+   "thumb": "items/a-6491d239-d304-4557-81ee-2c902688d294/1/thumb.jpg"
   }
  ]
 }
