@@ -832,6 +832,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6263fd0b-bab1-4ab8-87c2-e7143c684bae/1/pack.interior3dpack",
    "thumb": "items/a-6263fd0b-bab1-4ab8-87c2-e7143c684bae/1/thumb.jpg"
+  },
+  {
+   "id": "a-985a0222-b220-4b11-98d1-907f972e5e9e",
+   "name": "Folding Study Desk, Wall-Mounted",
+   "type": "Tables",
+   "description": "Oak wall cabinet, 80 cm wide, whose front folds down into a desk 50 cm deep. Shown open, with the desk 74 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1918803,
+   "sha256": "8b77c549c6b850c81282a4c8a0f61599d6d583080e76d6a8f6d62818a1629919",
+   "updated": "2026-12-30",
+   "pack": "items/a-985a0222-b220-4b11-98d1-907f972e5e9e/1/pack.interior3dpack",
+   "thumb": "items/a-985a0222-b220-4b11-98d1-907f972e5e9e/1/thumb.jpg"
   }
  ]
 }
