@@ -897,6 +897,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f66cea12-2edf-4a2a-b343-9223db974d97/1/pack.interior3dpack",
    "thumb": "items/a-f66cea12-2edf-4a2a-b343-9223db974d97/1/thumb.jpg"
+  },
+  {
+   "id": "a-a2042356-7de6-45d7-a7a4-3f2e7ddb9dde",
+   "name": "Loft Bed with Desk",
+   "type": "Beds",
+   "description": "Raised single bed, 90 × 200 cm, with guard rails and a ladder, over a full-width oak desk, a book shelf and drawers.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4837421,
+   "sha256": "c09547f7a16066dce52ea3ea649785adcde6b459c0ae0257841d5b782b615824",
+   "updated": "2026-12-30",
+   "pack": "items/a-a2042356-7de6-45d7-a7a4-3f2e7ddb9dde/1/pack.interior3dpack",
+   "thumb": "items/a-a2042356-7de6-45d7-a7a4-3f2e7ddb9dde/1/thumb.jpg"
   }
  ]
 }
