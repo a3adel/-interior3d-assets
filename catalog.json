@@ -715,6 +715,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ee221cc4-b899-416d-87f0-24c11d296402/1/pack.interior3dpack",
    "thumb": "items/a-ee221cc4-b899-416d-87f0-24c11d296402/1/thumb.jpg"
+  },
+  {
+   "id": "a-100e5d7c-8c63-42f5-b65c-866121db065b",
+   "name": "Bathroom Accessories Set",
+   "type": "Bathroom",
+   "description": "Walnut tray with a soap pump, a tumbler, a jar and a soap dish in sand stoneware and brass, and three rolled towels. Placed 86 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2541120,
+   "sha256": "fdbae44f877f5ef9cf395be7d1226188eda26776db78b23203009bdfaf3a9934",
+   "updated": "2026-12-30",
+   "pack": "items/a-100e5d7c-8c63-42f5-b65c-866121db065b/1/pack.interior3dpack",
+   "thumb": "items/a-100e5d7c-8c63-42f5-b65c-866121db065b/1/thumb.jpg"
   }
  ]
 }
