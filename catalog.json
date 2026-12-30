@@ -1625,6 +1625,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-1ee5067d-2770-45d3-b0d7-599ea1f0eaac/1/pack.interior3dpack",
    "thumb": "items/a-1ee5067d-2770-45d3-b0d7-599ea1f0eaac/1/thumb.jpg"
+  },
+  {
+   "id": "a-38a9107c-0038-41db-bc6d-ab3071b30835",
+   "name": "Dressing Table with Lit Mirror",
+   "type": "Tables",
+   "description": "Walnut dressing table, 110 × 45 cm, with three drawers, an arched mirror with working bulbs and a velvet stool. The stool moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3777211,
+   "sha256": "8605f1af49a911489f7972d0f79f3cf85624159798b1c2ade9328ca088ccc1a5",
+   "updated": "2026-12-30",
+   "pack": "items/a-38a9107c-0038-41db-bc6d-ab3071b30835/1/pack.interior3dpack",
+   "thumb": "items/a-38a9107c-0038-41db-bc6d-ab3071b30835/1/thumb.jpg"
   }
  ]
 }
