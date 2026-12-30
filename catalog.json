@@ -286,6 +286,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-144b478c-e008-4474-9e67-60e86cdfdb24/1/pack.interior3dpack",
    "thumb": "items/a-144b478c-e008-4474-9e67-60e86cdfdb24/1/thumb.jpg"
+  },
+  {
+   "id": "a-3e6296d6-ba64-4761-a402-a9ac1d506eca",
+   "name": "Swivel Barrel Armchair",
+   "type": "Seating",
+   "description": "Round armchair in oat boucle on a hidden swivel base, 84 cm across.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 880492,
+   "sha256": "fbb9318dc66f99a6817852a8cd754309eed7f6524fceb23b7ac6a77ad81ad223",
+   "updated": "2026-12-30",
+   "pack": "items/a-3e6296d6-ba64-4761-a402-a9ac1d506eca/1/pack.interior3dpack",
+   "thumb": "items/a-3e6296d6-ba64-4761-a402-a9ac1d506eca/1/thumb.jpg"
   }
  ]
 }
