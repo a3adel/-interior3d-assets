@@ -962,6 +962,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-030fe6da-1d41-4fc6-8479-8b31825767a7/1/pack.interior3dpack",
    "thumb": "items/a-030fe6da-1d41-4fc6-8479-8b31825767a7/1/thumb.jpg"
+  },
+  {
+   "id": "a-f53b5fa5-6a79-464e-a8b0-133d40acd968",
+   "name": "Moroccan Lantern Pendant",
+   "type": "Lighting",
+   "description": "Pierced brass lantern on a chain, 33 cm across, with star-shaped openings and a warm light. Set for a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1014304,
+   "sha256": "24061778abc1352a8ab8fa54281ce78a9d83c424a3add3efcab6ea085e29aa5a",
+   "updated": "2026-12-30",
+   "pack": "items/a-f53b5fa5-6a79-464e-a8b0-133d40acd968/1/pack.interior3dpack",
+   "thumb": "items/a-f53b5fa5-6a79-464e-a8b0-133d40acd968/1/thumb.jpg"
   }
  ]
 }
