@@ -1391,6 +1391,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-0bee0983-bf33-4df1-bbb3-e0beace3758d/1/pack.interior3dpack",
    "thumb": "items/a-0bee0983-bf33-4df1-bbb3-e0beace3758d/1/thumb.jpg"
+  },
+  {
+   "id": "a-6bb21ec2-f230-487d-8a87-1105625c0168",
+   "name": "Low Floor Dining Table with Cushions",
+   "type": "Tables",
+   "description": "Round oak table, 110 cm across and 33 cm high, with six floor cushions and a table setting. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 14026316,
+   "sha256": "831ef07145342ef006781bba965b65b1aed1e55e3244c59ef712111de1b25793",
+   "updated": "2026-12-30",
+   "pack": "items/a-6bb21ec2-f230-487d-8a87-1105625c0168/1/pack.interior3dpack",
+   "thumb": "items/a-6bb21ec2-f230-487d-8a87-1105625c0168/1/thumb.jpg"
   }
  ]
 }
