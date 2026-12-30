@@ -13,6 +13,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6f7af69e-5598-4624-b5dc-f869035efc2a/1/pack.interior3dpack",
    "thumb": "items/a-6f7af69e-5598-4624-b5dc-f869035efc2a/1/thumb.jpg"
+  },
+  {
+   "id": "a-d7ccf7e4-eb1f-4462-a642-19a312d53b96",
+   "name": "Curved Boucle Sofa",
+   "type": "Seating",
+   "description": "Rounded three-seat sofa in cream boucle, 270 cm wide. Looks good from every side, so it can stand in the middle of a reception.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1053574,
+   "sha256": "5abdb712b69e931370b140117ca530274e105eea6fdd0a76dc2b2162a60f44ac",
+   "updated": "2026-12-30",
+   "pack": "items/a-d7ccf7e4-eb1f-4462-a642-19a312d53b96/1/pack.interior3dpack",
+   "thumb": "items/a-d7ccf7e4-eb1f-4462-a642-19a312d53b96/1/thumb.jpg"
   }
  ]
 }
