@@ -2171,6 +2171,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-0034ab9c-8125-49ac-b510-801d7b96ac13/1/pack.interior3dpack",
    "thumb": "items/a-0034ab9c-8125-49ac-b510-801d7b96ac13/1/thumb.jpg"
+  },
+  {
+   "id": "a-dcbd4c68-79b1-4cef-859d-4a2438d40512",
+   "name": "Hotel Luggage and Minibar Unit",
+   "type": "Storage",
+   "description": "Walnut hotel unit, 180 × 55 cm and 150 cm high, with a luggage bench and hooks, a small fridge, a safe and a coffee tray.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5197043,
+   "sha256": "dd46692230a6860bfcca8717a09d55f87ea44ebac2013a7dd9818f3068407b18",
+   "updated": "2026-12-30",
+   "pack": "items/a-dcbd4c68-79b1-4cef-859d-4a2438d40512/1/pack.interior3dpack",
+   "thumb": "items/a-dcbd4c68-79b1-4cef-859d-4a2438d40512/1/thumb.jpg"
   }
  ]
 }
