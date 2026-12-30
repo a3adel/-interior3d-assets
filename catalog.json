@@ -923,6 +923,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f3991fd3-5f8f-46ed-bec3-4c40d3037d2a/1/pack.interior3dpack",
    "thumb": "items/a-f3991fd3-5f8f-46ed-bec3-4c40d3037d2a/1/thumb.jpg"
+  },
+  {
+   "id": "a-8d6b1285-f307-41a8-b123-b8f917836791",
+   "name": "Filing Pedestal",
+   "type": "Storage",
+   "description": "White steel unit on castors with three drawers, 40 × 52 cm, and a soft pad on top as a spare seat. Fits under a desk.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 927332,
+   "sha256": "bd1388e2b85f541c6faf832089d1232e19d77b165d0d6680c5969abf07c5b001",
+   "updated": "2026-12-30",
+   "pack": "items/a-8d6b1285-f307-41a8-b123-b8f917836791/1/pack.interior3dpack",
+   "thumb": "items/a-8d6b1285-f307-41a8-b123-b8f917836791/1/thumb.jpg"
   }
  ]
 }
