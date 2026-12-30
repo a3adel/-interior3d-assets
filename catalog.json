@@ -1248,6 +1248,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-659c6062-e642-40f0-878a-5da32f255894/1/pack.interior3dpack",
    "thumb": "items/a-659c6062-e642-40f0-878a-5da32f255894/1/thumb.jpg"
+  },
+  {
+   "id": "a-ee229d2a-db11-4ee1-9f4f-3b0e9aec860b",
+   "name": "Dumbbell Rack and Bench",
+   "type": "Other",
+   "description": "Three-tier rack with 13 pairs of dumbbells and an adjustable bench. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2856044,
+   "sha256": "05e85334c2e121bc1ecbfbb4214529bc6eaf728819ed9f7a336de9609ad1a4f5",
+   "updated": "2026-12-30",
+   "pack": "items/a-ee229d2a-db11-4ee1-9f4f-3b0e9aec860b/1/pack.interior3dpack",
+   "thumb": "items/a-ee229d2a-db11-4ee1-9f4f-3b0e9aec860b/1/thumb.jpg"
   }
  ]
 }
