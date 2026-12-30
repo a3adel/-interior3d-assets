@@ -1469,6 +1469,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-56764eba-2ec3-4073-95cb-74659f779170/1/pack.interior3dpack",
    "thumb": "items/a-56764eba-2ec3-4073-95cb-74659f779170/1/thumb.jpg"
+  },
+  {
+   "id": "a-6f7bf1b6-459d-4cdd-83fd-182f5c6af788",
+   "name": "Ramadan String Lights",
+   "type": "Lighting",
+   "description": "Wall garland, 300 cm wide, with small lanterns, stars and crescents and a warm light. The hooks are 2.4 m above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 534725,
+   "sha256": "2550cb2cf691421340e68b93e756aed94fec84ab004f3d148e72521405590071",
+   "updated": "2026-12-30",
+   "pack": "items/a-6f7bf1b6-459d-4cdd-83fd-182f5c6af788/1/pack.interior3dpack",
+   "thumb": "items/a-6f7bf1b6-459d-4cdd-83fd-182f5c6af788/1/thumb.jpg"
   }
  ]
 }
