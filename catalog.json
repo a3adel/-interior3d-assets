@@ -975,6 +975,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f53b5fa5-6a79-464e-a8b0-133d40acd968/1/pack.interior3dpack",
    "thumb": "items/a-f53b5fa5-6a79-464e-a8b0-133d40acd968/1/thumb.jpg"
+  },
+  {
+   "id": "a-01eeab52-c003-42ae-a7c6-2dad7a63368e",
+   "name": "Linear Office Light",
+   "type": "Lighting",
+   "description": "Suspended black LED profile, 150 cm long, with an even neutral light. Set for a 2.8 m ceiling, 195 cm above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 60492,
+   "sha256": "dfbc61b8620954fb0e6f6bc5f1050e57bceb53843e63c06f37ebbe74b6055f40",
+   "updated": "2026-12-30",
+   "pack": "items/a-01eeab52-c003-42ae-a7c6-2dad7a63368e/1/pack.interior3dpack",
+   "thumb": "items/a-01eeab52-c003-42ae-a7c6-2dad7a63368e/1/thumb.jpg"
   }
  ]
 }
