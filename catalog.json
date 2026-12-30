@@ -2145,6 +2145,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-55dfb0d5-d1e4-42e6-81f0-428551ab2eb5/1/pack.interior3dpack",
    "thumb": "items/a-55dfb0d5-d1e4-42e6-81f0-428551ab2eb5/1/thumb.jpg"
+  },
+  {
+   "id": "a-ba7227eb-23c9-41f1-8d2e-4fd1f73c9b1b",
+   "name": "Office Lockers",
+   "type": "Storage",
+   "description": "Twelve lockers with oak doors, locks and colour tags, 120 × 45 cm and 180 cm high, with a box and a plant on top.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1976298,
+   "sha256": "e0d660a5ba2ae7810fa26f01f889f499efe7bd654626e6b92e1eeb3753156a6d",
+   "updated": "2026-12-30",
+   "pack": "items/a-ba7227eb-23c9-41f1-8d2e-4fd1f73c9b1b/1/pack.interior3dpack",
+   "thumb": "items/a-ba7227eb-23c9-41f1-8d2e-4fd1f73c9b1b/1/thumb.jpg"
   }
  ]
 }
