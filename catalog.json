@@ -2106,6 +2106,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6278c35a-535f-4958-bbf2-22c9408a432c/1/pack.interior3dpack",
    "thumb": "items/a-6278c35a-535f-4958-bbf2-22c9408a432c/1/thumb.jpg"
+  },
+  {
+   "id": "a-f91b845c-0d2e-4bd7-855c-c103ddb81d60",
+   "name": "Training Chairs with Writing Tablet",
+   "type": "Seating",
+   "description": "Row of three chairs with sage shells, padded seats and oak writing tablets. Each chair moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4089859,
+   "sha256": "6d5b2a1046978e1d151d1fcd06a1984e9db7e4d062705081ba0d3847aa53a8e7",
+   "updated": "2026-12-30",
+   "pack": "items/a-f91b845c-0d2e-4bd7-855c-c103ddb81d60/1/pack.interior3dpack",
+   "thumb": "items/a-f91b845c-0d2e-4bd7-855c-c103ddb81d60/1/thumb.jpg"
   }
  ]
 }
