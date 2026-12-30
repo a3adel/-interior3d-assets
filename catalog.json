@@ -1092,6 +1092,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-0c3f4607-0ce6-46d9-9f90-0694b29a5714/1/pack.interior3dpack",
    "thumb": "items/a-0c3f4607-0ce6-46d9-9f90-0694b29a5714/1/thumb.jpg"
+  },
+  {
+   "id": "a-fb507576-dddf-4a0b-82c6-01822b3c08c1",
+   "name": "Built-in Barbecue Counter",
+   "type": "Outdoor",
+   "description": "Outdoor kitchen counter, 220 × 70 cm, with a gas grill, a sink and tap, steel doors and a dark stone top.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 476153,
+   "sha256": "008eb76c4b0d9541bf4da3fd36177c2da953a78a5d5b933527b066fec74e3d18",
+   "updated": "2026-12-30",
+   "pack": "items/a-fb507576-dddf-4a0b-82c6-01822b3c08c1/1/pack.interior3dpack",
+   "thumb": "items/a-fb507576-dddf-4a0b-82c6-01822b3c08c1/1/thumb.jpg"
   }
  ]
 }
