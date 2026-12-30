@@ -1079,6 +1079,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-736e0768-cbd6-469b-9f65-97fe1611e773/1/pack.interior3dpack",
    "thumb": "items/a-736e0768-cbd6-469b-9f65-97fe1611e773/1/thumb.jpg"
+  },
+  {
+   "id": "a-0c3f4607-0ce6-46d9-9f90-0694b29a5714",
+   "name": "Wooden Pergola",
+   "type": "Outdoor",
+   "description": "Timber pergola, 300 × 300 cm and 248 cm high, with braced posts and a slatted roof that casts striped shade.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1870080,
+   "sha256": "487290632fd24e708e2ebc0c0aaa7d7753f6726b7305f23ae30d891595cb1ec3",
+   "updated": "2026-12-30",
+   "pack": "items/a-0c3f4607-0ce6-46d9-9f90-0694b29a5714/1/pack.interior3dpack",
+   "thumb": "items/a-0c3f4607-0ce6-46d9-9f90-0694b29a5714/1/thumb.jpg"
   }
  ]
 }
