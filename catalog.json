@@ -1300,6 +1300,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-e6f87d83-f95b-4116-a525-c43b72b42cd3/1/pack.interior3dpack",
    "thumb": "items/a-e6f87d83-f95b-4116-a525-c43b72b42cd3/1/thumb.jpg"
+  },
+  {
+   "id": "a-6d3e16eb-159c-4218-9dec-f04b04da06ec",
+   "name": "Neoclassic Three-Seat Sofa",
+   "type": "Seating",
+   "description": "Cream sofa with gold lines, a carved crest and curved legs, 230 cm wide, in champagne jacquard with two velvet pillows.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 6503189,
+   "sha256": "279d3d1b9f1a0e2950a3f6a04879be4fcf1cb2e77fb90bc02e88122459c29061",
+   "updated": "2026-12-30",
+   "pack": "items/a-6d3e16eb-159c-4218-9dec-f04b04da06ec/1/pack.interior3dpack",
+   "thumb": "items/a-6d3e16eb-159c-4218-9dec-f04b04da06ec/1/thumb.jpg"
   }
  ]
 }
