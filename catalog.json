@@ -1560,6 +1560,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-8c5f85a1-34a1-4711-8171-f2bd490f9e71/1/pack.interior3dpack",
    "thumb": "items/a-8c5f85a1-34a1-4711-8171-f2bd490f9e71/1/thumb.jpg"
+  },
+  {
+   "id": "a-e60e780b-8340-4b1d-8956-a1ed3a678540",
+   "name": "Tufted Wingback Bed",
+   "type": "Beds",
+   "description": "Bed in forest green velvet for a 160 × 200 cm mattress, with a buttoned headboard and side wings, 138 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 6102041,
+   "sha256": "b35d3d0d804b147c84152ed20b57752ebbc0901ad39ee92647f2bd620cd08d5d",
+   "updated": "2026-12-30",
+   "pack": "items/a-e60e780b-8340-4b1d-8956-a1ed3a678540/1/pack.interior3dpack",
+   "thumb": "items/a-e60e780b-8340-4b1d-8956-a1ed3a678540/1/thumb.jpg"
   }
  ]
 }
