@@ -793,6 +793,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-829f3884-4b41-4f94-b4e5-1fba3b122ab3/1/pack.interior3dpack",
    "thumb": "items/a-829f3884-4b41-4f94-b4e5-1fba3b122ab3/1/thumb.jpg"
+  },
+  {
+   "id": "a-7b13e3b6-b5c5-4ed4-a136-f3f97c8e3091",
+   "name": "Standing Desk",
+   "type": "Tables",
+   "description": "Height-adjustable desk with an oak top, 160 × 80 cm, and a white steel frame. Shown raised, 110 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1849334,
+   "sha256": "ed809a5ec118adb3cf2cf37833747ed80622212de7efb43389e53b8fc5600c4f",
+   "updated": "2026-12-30",
+   "pack": "items/a-7b13e3b6-b5c5-4ed4-a136-f3f97c8e3091/1/pack.interior3dpack",
+   "thumb": "items/a-7b13e3b6-b5c5-4ed4-a136-f3f97c8e3091/1/thumb.jpg"
   }
  ]
 }
