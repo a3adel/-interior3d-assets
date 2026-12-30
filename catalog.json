@@ -1144,6 +1144,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-2d8c320b-d447-448e-a30f-a5db6e2e9b17/1/pack.interior3dpack",
    "thumb": "items/a-2d8c320b-d447-448e-a30f-a5db6e2e9b17/1/thumb.jpg"
+  },
+  {
+   "id": "a-e97ee053-ce95-4685-acaa-341281952660",
+   "name": "Date Palm in Pot",
+   "type": "Outdoor",
+   "description": "Young date palm in a terracotta pot, about 210 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 822215,
+   "sha256": "1f0215d26a13bbed5d6e314ac2b59da0b9d5762085bad69e6db6d75b564b59ff",
+   "updated": "2026-12-30",
+   "pack": "items/a-e97ee053-ce95-4685-acaa-341281952660/1/pack.interior3dpack",
+   "thumb": "items/a-e97ee053-ce95-4685-acaa-341281952660/1/thumb.jpg"
   }
  ]
 }
