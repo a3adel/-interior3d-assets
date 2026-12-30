@@ -741,6 +741,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-f7360590-346b-4c3b-9695-22254ff3d2fc/1/pack.interior3dpack",
    "thumb": "items/a-f7360590-346b-4c3b-9695-22254ff3d2fc/1/thumb.jpg"
+  },
+  {
+   "id": "a-94c8ba2b-bd80-4cd7-9f0b-93a5109f204b",
+   "name": "Accessible Grab Rail Set",
+   "type": "Bathroom",
+   "description": "Two steel grab rails, 60 cm each, one level and one upright, and a folding shower seat 48 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 211318,
+   "sha256": "a33257e0ab707f316451b35da833037715e1a61b41829346b5f319581e51904b",
+   "updated": "2026-12-30",
+   "pack": "items/a-94c8ba2b-bd80-4cd7-9f0b-93a5109f204b/1/pack.interior3dpack",
+   "thumb": "items/a-94c8ba2b-bd80-4cd7-9f0b-93a5109f204b/1/thumb.jpg"
   }
  ]
 }
