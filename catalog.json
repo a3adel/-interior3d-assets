@@ -156,6 +156,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-9aa05508-52a1-4480-b33d-b0afd86858d6/1/pack.interior3dpack",
    "thumb": "items/a-9aa05508-52a1-4480-b33d-b0afd86858d6/1/thumb.jpg"
+  },
+  {
+   "id": "a-67013916-0b05-477f-8d80-d76d1ff81c3e",
+   "name": "Globe Cluster Pendant",
+   "type": "Lighting",
+   "description": "Seven opal glass globes at different heights on brass drops, with a warm light. Hangs 115 cm from a 2.8 m ceiling.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 348654,
+   "sha256": "ec522e7a9a942f06afd1e236de8973e5fcbfb3b51cd84ae1b883869911f3b196",
+   "updated": "2026-12-30",
+   "pack": "items/a-67013916-0b05-477f-8d80-d76d1ff81c3e/1/pack.interior3dpack",
+   "thumb": "items/a-67013916-0b05-477f-8d80-d76d1ff81c3e/1/thumb.jpg"
   }
  ]
 }
