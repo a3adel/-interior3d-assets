@@ -1885,6 +1885,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-aaad3b8b-63c5-470d-9d84-012a215bd2c8/1/pack.interior3dpack",
    "thumb": "items/a-aaad3b8b-63c5-470d-9d84-012a215bd2c8/1/thumb.jpg"
+  },
+  {
+   "id": "a-ff8b08f8-6156-4174-b917-df075f3ab0c0",
+   "name": "Café Counter with Pastry Display",
+   "type": "Kitchen",
+   "description": "Fluted oak and marble counter, 240 × 70 cm, with a lit glass case full of cakes, croissants and breads. Worktop 92 cm high, case 129 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3123357,
+   "sha256": "ea06a35d3cccf0b214269a1d1f09273a6b5d20a119d10a5184a029170ecba09f",
+   "updated": "2026-12-30",
+   "pack": "items/a-ff8b08f8-6156-4174-b917-df075f3ab0c0/1/pack.interior3dpack",
+   "thumb": "items/a-ff8b08f8-6156-4174-b917-df075f3ab0c0/1/thumb.jpg"
   }
  ]
 }
