@@ -1287,6 +1287,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-3010f8e5-b8c7-4f40-8a96-7ee438630743/1/pack.interior3dpack",
    "thumb": "items/a-3010f8e5-b8c7-4f40-8a96-7ee438630743/1/thumb.jpg"
+  },
+  {
+   "id": "a-e6f87d83-f95b-4116-a525-c43b72b42cd3",
+   "name": "Master Bedroom Set",
+   "type": "Room set",
+   "description": "Upholstered bed for a 180 × 200 cm mattress, two bedside tables with working lamps, a bench and a rug. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 14625032,
+   "sha256": "85dafb694b99834ab69420c77402bbec5b7401ecf29087c8a0ae64e8a0e5b20c",
+   "updated": "2026-12-30",
+   "pack": "items/a-e6f87d83-f95b-4116-a525-c43b72b42cd3/1/pack.interior3dpack",
+   "thumb": "items/a-e6f87d83-f95b-4116-a525-c43b72b42cd3/1/thumb.jpg"
   }
  ]
 }
