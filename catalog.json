@@ -1807,6 +1807,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-5633b9ea-b860-4dc0-9f32-27b31c52a62f/1/pack.interior3dpack",
    "thumb": "items/a-5633b9ea-b860-4dc0-9f32-27b31c52a62f/1/thumb.jpg"
+  },
+  {
+   "id": "a-40a0e758-226f-4760-bde1-e3afe53d33a6",
+   "name": "Restaurant Booth for Four",
+   "type": "Seating",
+   "description": "Two facing benches in cognac leather and walnut, 120 cm wide, with a table between them. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5019294,
+   "sha256": "738da3cb4a3242e70582e4841926a8eb1c558c959645293402ed01585235fc8f",
+   "updated": "2026-12-30",
+   "pack": "items/a-40a0e758-226f-4760-bde1-e3afe53d33a6/1/pack.interior3dpack",
+   "thumb": "items/a-40a0e758-226f-4760-bde1-e3afe53d33a6/1/thumb.jpg"
   }
  ]
 }
