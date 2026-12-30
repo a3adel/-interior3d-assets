@@ -598,6 +598,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-59d8fbc9-54db-4ecb-a02d-c68b1939ccb8/1/pack.interior3dpack",
    "thumb": "items/a-59d8fbc9-54db-4ecb-a02d-c68b1939ccb8/1/thumb.jpg"
+  },
+  {
+   "id": "a-368f9e8d-cad7-43ee-aa89-59befe40c1de",
+   "name": "Countertop Appliances Set",
+   "type": "Kitchen",
+   "description": "Cream toaster, blender and stand mixer in a row, about 100 cm wide in all. Placed at counter height, 90 cm.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 762282,
+   "sha256": "b15618ff351beb30f6a1cc2ca4c2ba4d718c177a8254ed4c29a006d182f3d88e",
+   "updated": "2026-12-30",
+   "pack": "items/a-368f9e8d-cad7-43ee-aa89-59befe40c1de/1/pack.interior3dpack",
+   "thumb": "items/a-368f9e8d-cad7-43ee-aa89-59befe40c1de/1/thumb.jpg"
   }
  ]
 }
