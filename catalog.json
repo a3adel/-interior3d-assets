@@ -494,6 +494,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-57e2c952-7b8f-424d-acd4-126e38e4a53e/1/pack.interior3dpack",
    "thumb": "items/a-57e2c952-7b8f-424d-acd4-126e38e4a53e/1/thumb.jpg"
+  },
+  {
+   "id": "a-6f97a317-e8d9-4874-b407-a14991e51cf1",
+   "name": "Large Round Mirror",
+   "type": "Decor",
+   "description": "Round wall mirror, 100 cm across, with a thin brass frame. Placed with its centre 1.5 m above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 125936,
+   "sha256": "2222b54758d0b128e6cfa9c50c518a9b5020ddf41621d21507bc870fe454e219",
+   "updated": "2026-12-30",
+   "pack": "items/a-6f97a317-e8d9-4874-b407-a14991e51cf1/1/pack.interior3dpack",
+   "thumb": "items/a-6f97a317-e8d9-4874-b407-a14991e51cf1/1/thumb.jpg"
   }
  ]
 }
