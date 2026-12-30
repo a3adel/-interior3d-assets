@@ -1183,6 +1183,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d3779907-dd64-4cff-879b-e5c15c05dc47/1/pack.interior3dpack",
    "thumb": "items/a-d3779907-dd64-4cff-879b-e5c15c05dc47/1/thumb.jpg"
+  },
+  {
+   "id": "a-7083d979-d53d-44ff-a312-0d78233785a2",
+   "name": "Pampas Grass Vase",
+   "type": "Decor",
+   "description": "Sand-coloured floor vase with tall dried pampas grass, about 160 cm high.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1539436,
+   "sha256": "d75dd12bcd2d4b2e6ea9c9683b3fba948c0e4a909da755eae13693b4d873a5f3",
+   "updated": "2026-12-30",
+   "pack": "items/a-7083d979-d53d-44ff-a312-0d78233785a2/1/pack.interior3dpack",
+   "thumb": "items/a-7083d979-d53d-44ff-a312-0d78233785a2/1/thumb.jpg"
   }
  ]
 }
