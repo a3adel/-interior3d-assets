@@ -2210,6 +2210,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-8aef6af8-63ca-41f8-b859-bf657743e4a8/1/pack.interior3dpack",
    "thumb": "items/a-8aef6af8-63ca-41f8-b859-bf657743e4a8/1/thumb.jpg"
+  },
+  {
+   "id": "a-bc13dfb6-44f2-4a07-980d-1dc65dfc2da1",
+   "name": "Mobile Whiteboard",
+   "type": "Other",
+   "description": "Whiteboard, 150 × 100 cm, on a white frame with castors, 182 cm high, with drawings, notes, pens and an eraser.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 245269,
+   "sha256": "d75dfb7bf7539f1b752d26251cc82756b415f2868fd00f8ac2b93c822b0af9c0",
+   "updated": "2026-12-30",
+   "pack": "items/a-bc13dfb6-44f2-4a07-980d-1dc65dfc2da1/1/pack.interior3dpack",
+   "thumb": "items/a-bc13dfb6-44f2-4a07-980d-1dc65dfc2da1/1/thumb.jpg"
   }
  ]
 }
