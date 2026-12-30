@@ -2028,6 +2028,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-cf19c500-c0c9-40bb-b915-bf7a4ff21628/1/pack.interior3dpack",
    "thumb": "items/a-cf19c500-c0c9-40bb-b915-bf7a4ff21628/1/thumb.jpg"
+  },
+  {
+   "id": "a-fe4571c7-783e-4377-93ac-2af978448bf0",
+   "name": "Fitting Room",
+   "type": "Other",
+   "description": "Shop cubicle, 110 × 110 cm and 220 cm high, with a curtain, a tall mirror, a seat, hooks and its own light.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 4969850,
+   "sha256": "84eeec93658a27cd9e338dd4fdfa7b441bc04bb53106210e87b84bf0c2deeeb2",
+   "updated": "2026-12-30",
+   "pack": "items/a-fe4571c7-783e-4377-93ac-2af978448bf0/1/pack.interior3dpack",
+   "thumb": "items/a-fe4571c7-783e-4377-93ac-2af978448bf0/1/thumb.jpg"
   }
  ]
 }
