@@ -1599,6 +1599,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-eb8ee828-81d9-4c7e-99d7-57f09ec8eab9/1/pack.interior3dpack",
    "thumb": "items/a-eb8ee828-81d9-4c7e-99d7-57f09ec8eab9/1/thumb.jpg"
+  },
+  {
+   "id": "a-f57b718b-a112-43c4-ade5-aa0e4372eba6",
+   "name": "Sofa Bed, Open",
+   "type": "Seating",
+   "description": "Three-seat sofa, 186 cm wide, shown unfolded as a double bed, 140 × 195 cm, with bedding. Needs 225 cm from the wall.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 7122728,
+   "sha256": "16cf6162daae19ea570b9f00042988d3340544700a4a6c26a61c0f290bf482bf",
+   "updated": "2026-12-30",
+   "pack": "items/a-f57b718b-a112-43c4-ade5-aa0e4372eba6/1/pack.interior3dpack",
+   "thumb": "items/a-f57b718b-a112-43c4-ade5-aa0e4372eba6/1/thumb.jpg"
   }
  ]
 }
