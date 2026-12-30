@@ -2249,6 +2249,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-eb53b9d4-6352-4ab4-92c5-0ab323717c92/1/pack.interior3dpack",
    "thumb": "items/a-eb53b9d4-6352-4ab4-92c5-0ab323717c92/1/thumb.jpg"
+  },
+  {
+   "id": "a-d05c1a85-c0be-4589-865b-00e841fdbb3f",
+   "name": "Dental Chair Unit",
+   "type": "Other",
+   "description": "Reclining dental chair in mint leather with a working lamp, an instrument tray, a basin and a foot switch.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2696928,
+   "sha256": "3398029f6a497c14bff9f0f44741eac86d5657dae47de3ede804f189a037204b",
+   "updated": "2026-12-30",
+   "pack": "items/a-d05c1a85-c0be-4589-865b-00e841fdbb3f/1/pack.interior3dpack",
+   "thumb": "items/a-d05c1a85-c0be-4589-865b-00e841fdbb3f/1/thumb.jpg"
   }
  ]
 }
