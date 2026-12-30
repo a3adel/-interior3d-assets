@@ -1378,6 +1378,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-884a19e6-e8ee-44da-97b3-b16554ae5f44/1/pack.interior3dpack",
    "thumb": "items/a-884a19e6-e8ee-44da-97b3-b16554ae5f44/1/thumb.jpg"
+  },
+  {
+   "id": "a-0bee0983-bf33-4df1-bbb3-e0beace3758d",
+   "name": "Copper Tray Table",
+   "type": "Tables",
+   "description": "Round copper tray, 70 cm across, with an engraved star pattern, on a folding stand of six turned legs.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2247572,
+   "sha256": "30c04b40262a5b88a5024c8e5e7ac1b3e11e06cca04fc34e4a37315d9a32d703",
+   "updated": "2026-12-30",
+   "pack": "items/a-0bee0983-bf33-4df1-bbb3-e0beace3758d/1/pack.interior3dpack",
+   "thumb": "items/a-0bee0983-bf33-4df1-bbb3-e0beace3758d/1/thumb.jpg"
   }
  ]
 }
