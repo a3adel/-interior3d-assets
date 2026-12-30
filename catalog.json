@@ -1703,6 +1703,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-2ff403bf-925a-4ec9-80c5-349edfad9d3e/1/pack.interior3dpack",
    "thumb": "items/a-2ff403bf-925a-4ec9-80c5-349edfad9d3e/1/thumb.jpg"
+  },
+  {
+   "id": "a-341e08b5-9469-454f-b93e-61ea5e1cf0dd",
+   "name": "Baby Changing Table",
+   "type": "Storage",
+   "description": "White and oak changing table, 102 × 53 cm and 90 cm high, with a padded mat, three drawers, a basket, towels and a small bear.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5753952,
+   "sha256": "7f47295eae7d4374c3be840503904d17107e3f418bbd1919099b465e6a9a7f51",
+   "updated": "2026-12-30",
+   "pack": "items/a-341e08b5-9469-454f-b93e-61ea5e1cf0dd/1/pack.interior3dpack",
+   "thumb": "items/a-341e08b5-9469-454f-b93e-61ea5e1cf0dd/1/thumb.jpg"
   }
  ]
 }
