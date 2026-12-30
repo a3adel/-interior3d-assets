@@ -26,6 +26,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d7ccf7e4-eb1f-4462-a642-19a312d53b96/1/pack.interior3dpack",
    "thumb": "items/a-d7ccf7e4-eb1f-4462-a642-19a312d53b96/1/thumb.jpg"
+  },
+  {
+   "id": "a-d9057f6f-9a20-42c0-a9be-2c816a11c989",
+   "name": "Majlis Corner Seating",
+   "type": "Seating",
+   "description": "Arabic floor seating for a corner, 270 × 270 cm: low mattresses, back cushions and arm bolsters in red jacquard with gold trim.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 6801486,
+   "sha256": "5be9a674139cf725c27541c3052ab30a28e7aada168217eaa50edc3d6427ad15",
+   "updated": "2026-12-30",
+   "pack": "items/a-d9057f6f-9a20-42c0-a9be-2c816a11c989/1/pack.interior3dpack",
+   "thumb": "items/a-d9057f6f-9a20-42c0-a9be-2c816a11c989/1/thumb.jpg"
   }
  ]
 }
