@@ -1326,6 +1326,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6778c3d9-b944-4af0-942d-1291af5c2353/1/pack.interior3dpack",
    "thumb": "items/a-6778c3d9-b944-4af0-942d-1291af5c2353/1/thumb.jpg"
+  },
+  {
+   "id": "a-1e286c33-d094-4b82-8b46-44cff938bd07",
+   "name": "Wingback Armchair with Footstool",
+   "type": "Seating",
+   "description": "High-back reading chair in dusty blue velvet with a buttoned back, and a matching footstool. Each piece moves on its own.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 9930682,
+   "sha256": "99b9da80a3b9ec1b13eef7ca71ddc19188e0bba06fc87ed10e7026c6588ec10d",
+   "updated": "2026-12-30",
+   "pack": "items/a-1e286c33-d094-4b82-8b46-44cff938bd07/1/pack.interior3dpack",
+   "thumb": "items/a-1e286c33-d094-4b82-8b46-44cff938bd07/1/thumb.jpg"
   }
  ]
 }
