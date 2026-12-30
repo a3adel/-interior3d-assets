@@ -1209,6 +1209,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ec47154f-ce4a-49cc-82ba-d99e887ad3fc/1/pack.interior3dpack",
    "thumb": "items/a-ec47154f-ce4a-49cc-82ba-d99e887ad3fc/1/thumb.jpg"
+  },
+  {
+   "id": "a-2ee6a03f-1bd9-4b89-9a9a-88f3501cebef",
+   "name": "Fluted Electric Fireplace",
+   "type": "Decor",
+   "description": "White fluted surround, 146 cm wide and 110 cm high, around an electric fire with logs, flames and a warm light.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 339044,
+   "sha256": "866838159750e3338019789ddc86795f9d37c04ce152ac9c7aec7eabde800e7e",
+   "updated": "2026-12-30",
+   "pack": "items/a-2ee6a03f-1bd9-4b89-9a9a-88f3501cebef/1/pack.interior3dpack",
+   "thumb": "items/a-2ee6a03f-1bd9-4b89-9a9a-88f3501cebef/1/thumb.jpg"
   }
  ]
 }
