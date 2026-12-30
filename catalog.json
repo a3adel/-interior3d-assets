@@ -2158,6 +2158,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-ba7227eb-23c9-41f1-8d2e-4fd1f73c9b1b/1/pack.interior3dpack",
    "thumb": "items/a-ba7227eb-23c9-41f1-8d2e-4fd1f73c9b1b/1/thumb.jpg"
+  },
+  {
+   "id": "a-0034ab9c-8125-49ac-b510-801d7b96ac13",
+   "name": "Clinic Medicine Cabinet",
+   "type": "Storage",
+   "description": "White steel cabinet, 90 × 40 cm and 180 cm high, with glass doors over medicines and supplies and closed doors below.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2984514,
+   "sha256": "df8053d5690e9fcf4ab8d3145fa45fd2ca86c024de686508e905cf13d0d51b2e",
+   "updated": "2026-12-30",
+   "pack": "items/a-0034ab9c-8125-49ac-b510-801d7b96ac13/1/pack.interior3dpack",
+   "thumb": "items/a-0034ab9c-8125-49ac-b510-801d7b96ac13/1/thumb.jpg"
   }
  ]
 }
