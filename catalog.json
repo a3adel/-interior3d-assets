@@ -767,6 +767,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d7749ecc-a1ac-4afe-a659-8fd6cf37d49f/1/pack.interior3dpack",
    "thumb": "items/a-d7749ecc-a1ac-4afe-a659-8fd6cf37d49f/1/thumb.jpg"
+  },
+  {
+   "id": "a-dcda7ed5-e9bc-4746-b947-a2df07fa5743",
+   "name": "Modular Pantry Shelving",
+   "type": "Storage",
+   "description": "Oak and black steel shelving, 120 × 36 cm and 180 cm high, filled with jars, boxes, bottles and baskets.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 5370453,
+   "sha256": "9f9a53984fd0e51305406da154662d6401be151e37e88b1dd0b3173c47f9c89a",
+   "updated": "2026-12-30",
+   "pack": "items/a-dcda7ed5-e9bc-4746-b947-a2df07fa5743/1/pack.interior3dpack",
+   "thumb": "items/a-dcda7ed5-e9bc-4746-b947-a2df07fa5743/1/thumb.jpg"
   }
  ]
 }
