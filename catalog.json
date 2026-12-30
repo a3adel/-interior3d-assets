@@ -624,6 +624,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-175c907b-a43f-4023-83ad-361080fb61ca/1/pack.interior3dpack",
    "thumb": "items/a-175c907b-a43f-4023-83ad-361080fb61ca/1/thumb.jpg"
+  },
+  {
+   "id": "a-128dc17c-b2c9-4a65-9895-f60ef9b15e28",
+   "name": "Wine Fridge",
+   "type": "Kitchen",
+   "description": "Under-counter wine fridge, 60 cm wide and 82 cm high, with a glass door, oak racks and 30 bottles. Lit inside.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 3085947,
+   "sha256": "29645303810a203b02fc014d31864ec4d6a8a4c162f9733d745669a7388e9615",
+   "updated": "2026-12-30",
+   "pack": "items/a-128dc17c-b2c9-4a65-9895-f60ef9b15e28/1/pack.interior3dpack",
+   "thumb": "items/a-128dc17c-b2c9-4a65-9895-f60ef9b15e28/1/thumb.jpg"
   }
  ]
 }
