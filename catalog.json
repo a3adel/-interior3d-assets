@@ -455,6 +455,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-d7448ebe-b4d0-4f7d-8b43-2214b06d5914/1/pack.interior3dpack",
    "thumb": "items/a-d7448ebe-b4d0-4f7d-8b43-2214b06d5914/1/thumb.jpg"
+  },
+  {
+   "id": "a-832d300c-99b3-40ea-9439-d6658d17bc76",
+   "name": "Alabaster Wall Light",
+   "type": "Lighting",
+   "description": "Half-round alabaster wall light with brass caps, 34 cm high, with a warm light. Placed 1.6 m above the floor.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 184498,
+   "sha256": "341889857795ee6c988996c87e50984e76f1155da31e50ada61ba554f6577bc8",
+   "updated": "2026-12-30",
+   "pack": "items/a-832d300c-99b3-40ea-9439-d6658d17bc76/1/pack.interior3dpack",
+   "thumb": "items/a-832d300c-99b3-40ea-9439-d6658d17bc76/1/thumb.jpg"
   }
  ]
 }
