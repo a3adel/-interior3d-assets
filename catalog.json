@@ -2288,6 +2288,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-6491d239-d304-4557-81ee-2c902688d294/1/pack.interior3dpack",
    "thumb": "items/a-6491d239-d304-4557-81ee-2c902688d294/1/thumb.jpg"
+  },
+  {
+   "id": "a-e992a0fb-b800-4cfe-a6e7-44bf494c38b8",
+   "name": "Shampoo Basin Chair",
+   "type": "Other",
+   "description": "Reclining salon chair in taupe leather with a leg rest and a ceramic basin with a tap and a hand spray.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 2421869,
+   "sha256": "95d94f4287d9432fd01f404dbba9b8b827fbd7e63d37c95cfac5b90432d4322b",
+   "updated": "2026-12-30",
+   "pack": "items/a-e992a0fb-b800-4cfe-a6e7-44bf494c38b8/1/pack.interior3dpack",
+   "thumb": "items/a-e992a0fb-b800-4cfe-a6e7-44bf494c38b8/1/thumb.jpg"
   }
  ]
 }
