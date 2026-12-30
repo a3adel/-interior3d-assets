@@ -689,6 +689,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-5b8d32c9-44be-4018-bc19-6d4b05f5db56/1/pack.interior3dpack",
    "thumb": "items/a-5b8d32c9-44be-4018-bc19-6d4b05f5db56/1/thumb.jpg"
+  },
+  {
+   "id": "a-56fd34be-2c43-4c56-9801-89fe2138916d",
+   "name": "Hammam Basin",
+   "type": "Bathroom",
+   "description": "Carved marble wall basin, 56 cm wide, on an arched back plate with a brass star and tap. For a hammam or a guest bathroom.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 483131,
+   "sha256": "f6b944bd7b0e56582758a58f9fccdc84c10aaa322e84db5d5e22fb733dd96591",
+   "updated": "2026-12-30",
+   "pack": "items/a-56fd34be-2c43-4c56-9801-89fe2138916d/1/pack.interior3dpack",
+   "thumb": "items/a-56fd34be-2c43-4c56-9801-89fe2138916d/1/thumb.jpg"
   }
  ]
 }
