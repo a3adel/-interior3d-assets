@@ -403,6 +403,19 @@
    "updated": "2026-12-30",
    "pack": "items/a-c12233d2-dd28-42d4-b7c9-6632f030c458/1/pack.interior3dpack",
    "thumb": "items/a-c12233d2-dd28-42d4-b7c9-6632f030c458/1/thumb.jpg"
+  },
+  {
+   "id": "a-870e0f82-4a62-4ac4-982d-62ca7693008b",
+   "name": "Floating TV Wall Panel",
+   "type": "Storage",
+   "description": "Slatted walnut wall panel, 240 cm wide, with a floating white cabinet and hidden light strips. Leaves room for a TV up to 75 inches.",
+   "author": "Interior 3D",
+   "version": 1,
+   "size": 1921565,
+   "sha256": "d76924a7e9c167d67e960bafade9ccee264a70f23fcfa99610874d955546871d",
+   "updated": "2026-12-30",
+   "pack": "items/a-870e0f82-4a62-4ac4-982d-62ca7693008b/1/pack.interior3dpack",
+   "thumb": "items/a-870e0f82-4a62-4ac4-982d-62ca7693008b/1/thumb.jpg"
   }
  ]
 }
